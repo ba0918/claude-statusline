@@ -12,6 +12,9 @@ use statusline_core::{Colour, Probe, width};
 /// How long each subprocess is given.
 const TIMEOUT: Duration = Duration::from_secs(1);
 
+/// How often a process whose output has ended is checked for its exit.
+const POLL: Duration = Duration::from_millis(1);
+
 /// Colour is off when `NO_COLOR` or `STATUSLINE_NO_COLOR` is set and not empty.
 pub(crate) fn colour() -> Colour {
     let set = |name: &str| std::env::var_os(name).is_some_and(|v| !v.is_empty());
@@ -127,16 +130,26 @@ impl Running {
     /// process still running then is killed and reaped.
     fn finish(mut self) -> Option<Vec<u8>> {
         let left = self.deadline.saturating_duration_since(Instant::now());
-        match self.output.recv_timeout(left) {
-            Ok(out) => {
-                let status = self.child.wait().ok()?;
-                status.success().then_some(out)
-            }
-            Err(_) => {
-                // Killing fails only when the process already exited; reap it either way.
-                let _ = self.child.kill();
-                let _ = self.child.wait();
-                None
+        // The end of standard output is not the end of the process: one that
+        // closes it and keeps running must still be stopped at the deadline.
+        if let Ok(out) = self.output.recv_timeout(left)
+            && let Some(ok) = self.exit_status()
+        {
+            return ok.then_some(out);
+        }
+        // Killing fails only when the process already exited; reap it either way.
+        let _ = self.child.kill();
+        let _ = self.child.wait();
+        None
+    }
+
+    /// Whether the process exited 0, or `None` when it has not exited by the deadline.
+    fn exit_status(&mut self) -> Option<bool> {
+        loop {
+            match self.child.try_wait() {
+                Ok(Some(status)) => return Some(status.success()),
+                Ok(None) if Instant::now() < self.deadline => thread::sleep(POLL),
+                _ => return None,
             }
         }
     }
@@ -152,6 +165,16 @@ mod tests {
         let mut cmd = Command::new("sleep");
         cmd.arg("5");
         let running = Running::start(&mut cmd).expect("sleep starts");
+        assert_eq!(running.finish(), None);
+        assert!(started.elapsed() < Duration::from_secs(3));
+    }
+
+    #[test]
+    fn a_process_that_closes_its_output_and_keeps_running_is_killed_at_its_deadline() {
+        let started = Instant::now();
+        let mut cmd = Command::new("sh");
+        cmd.args(["-c", "exec 1>&-; exec sleep 5"]);
+        let running = Running::start(&mut cmd).expect("sh starts");
         assert_eq!(running.finish(), None);
         assert!(started.elapsed() < Duration::from_secs(3));
     }
