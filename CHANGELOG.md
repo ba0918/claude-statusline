@@ -5,6 +5,9 @@ follow [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+- The release archive carries `THIRD_PARTY_NOTICES.md` beside the binary: the Unicode License V3
+  notice for the character width table, which is derived from the Unicode Character Database.
+
 ## [0.1.0] - 2026-11-29
 
 - The `claude-statusline` command: set as Claude Code's `statusLine` command, it reads the
