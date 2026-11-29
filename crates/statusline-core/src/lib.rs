@@ -6,6 +6,7 @@ mod eaw_table;
 pub mod files;
 mod format;
 pub mod input;
+mod lines;
 pub mod marker;
 mod meter;
 mod style;
