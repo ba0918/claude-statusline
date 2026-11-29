@@ -1,0 +1,32 @@
+[workspace]
+members = ["crates/statusline-core", "crates/claude-statusline"]
+resolver = "3"
+
+# The version lives here and nowhere else; every package inherits it, and
+# `claude-statusline --version` prints it.
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+# The same as the pinned toolchain, so the checks that build with the pin also
+# check this declaration.
+rust-version = "1.100"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/ba0918/claude-statusline"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+unsafe_op_in_unsafe_fn = "deny"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+allow_attributes = "warn"
+allow_attributes_without_reason = "warn"
+undocumented_unsafe_blocks = "warn"
+todo = "warn"
+unimplemented = "warn"
+dbg_macro = "warn"
+needless_pass_by_value = "warn"
+wildcard_enum_match_arm = "warn"
+
+[profile.release]
+strip = true

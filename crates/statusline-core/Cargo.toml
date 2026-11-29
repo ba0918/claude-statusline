@@ -1,0 +1,12 @@
+[package]
+name = "statusline-core"
+description = "Pure rendering of the claude-statusline lines from the Claude Code session state."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[lints]
+workspace = true
