@@ -1,5 +1,6 @@
 //! The lines of the status line, each with its renderings from most detailed down.
 
+pub(crate) mod budget;
 pub(crate) mod place;
 
 use crate::files::FileCounts;
