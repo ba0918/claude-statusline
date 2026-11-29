@@ -10,3 +10,11 @@ publish = false
 
 [lints]
 workspace = true
+
+[dev-dependencies]
+serde_json = "1.0.154"
+tempfile = "3.27.0"
+
+[dependencies]
+statusline-core = { path = "../statusline-core" }
+terminal_size = "0.4.4"
