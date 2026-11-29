@@ -9,5 +9,8 @@ pub mod input;
 mod lines;
 pub mod marker;
 mod meter;
+pub mod render;
 mod style;
 pub mod text;
+
+pub use render::{Colour, Probe, render};
