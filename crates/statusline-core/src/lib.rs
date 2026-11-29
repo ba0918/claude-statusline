@@ -12,5 +12,6 @@ mod meter;
 pub mod render;
 mod style;
 pub mod text;
+pub mod width;
 
 pub use render::{Colour, Probe, render};
