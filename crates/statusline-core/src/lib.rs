@@ -1,3 +1,6 @@
 //! The lines of the status line, computed from plain values: no clock, no
 //! terminal, no subprocess. The binary gathers those and hands them in.
 #![deny(clippy::print_stdout, clippy::print_stderr)]
+
+mod eaw_table;
+pub mod text;
