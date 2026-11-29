@@ -15,6 +15,12 @@ follow [Semantic Versioning](https://semver.org/).
   - a warning row naming any field of the wrong type, where the script printed nothing at all;
   - a line cut to the width keeps its colours and ends with `…`;
   - counts print as integers (`2`, not `2.0`);
+  - a field that is `null` is treated as absent and leaves its segment out, where the script
+    failed and printed nothing (for example on `"cost": null`);
+  - input whose top-level JSON value is not an object prints `[statusline: no data]`, like input
+    that is not JSON;
+  - `COLUMNS` is read only as a decimal integer, optionally signed and surrounded by
+    whitespace, so a value such as `1_20` that the script accepted is ignored;
   - an argument other than `--version` and `--help` is refused with exit status 2.
 - Markers for the claude-mods mod, invisible without it: the cache expiry, the slot for the
   Fable allowance at the end of the budget line, and the start of the warning row.
