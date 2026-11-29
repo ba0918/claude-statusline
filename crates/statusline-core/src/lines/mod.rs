@@ -1,6 +1,7 @@
 //! The lines of the status line, each with its renderings from most detailed down.
 
 pub(crate) mod budget;
+pub(crate) mod load;
 pub(crate) mod place;
 
 use crate::files::FileCounts;
@@ -16,6 +17,13 @@ pub struct Probe {
     pub now: f64,
     pub branch: Option<String>,
     pub file_counts: Option<FileCounts>,
+}
+
+/// Which rendering of a line: with its detail, or with it shed.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+enum Detail {
+    Full,
+    Short,
 }
 
 /// A space, `│` in dim, and a space.

@@ -1,24 +1,18 @@
 //! The budget line: the model, and how much of each rate-limit window is spent.
 
-use super::{Probe, first_that_fits, join};
+use super::{Detail, Probe, first_that_fits, join};
 use crate::format::{percentage, time_to};
 use crate::input::{Input, RateWindow};
 use crate::marker::SLOT_FABLE;
 use crate::meter::{elapsed, rate_meter};
 use crate::style::{Code, Gauge, OK, Style, level};
 
-#[derive(Debug, Clone, Copy, PartialEq, Eq)]
-enum Detail {
-    WithResets,
-    WithoutResets,
-}
-
 pub(crate) fn budget(input: &Input, probe: &Probe, style: Style) -> String {
     first_that_fits(
         probe.width,
         vec![
-            line(input, probe.now, style, Detail::WithResets),
-            line(input, probe.now, style, Detail::WithoutResets),
+            line(input, probe.now, style, Detail::Full),
+            line(input, probe.now, style, Detail::Short),
         ],
     )
 }
@@ -76,7 +70,7 @@ fn window(
     }
     out.push(' ');
     out.push_str(&style.paint(level(used, Gauge::Rate).code(), &percentage(used)));
-    if let (Detail::WithResets, Some(resets_at)) = (detail, window.resets_at) {
+    if let (Detail::Full, Some(resets_at)) = (detail, window.resets_at) {
         out.push(' ');
         out.push_str(&style.text(Code::Dim, &time_to(resets_at, now)));
     }
