@@ -4,4 +4,5 @@
 
 mod eaw_table;
 mod format;
+mod style;
 pub mod text;
