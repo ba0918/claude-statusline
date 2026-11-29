@@ -62,3 +62,6 @@ nothing.
 
 MIT or Apache-2.0, at your option. See [LICENSE-MIT](LICENSE-MIT) and
 [LICENSE-APACHE](LICENSE-APACHE).
+
+The character width table is derived from the Unicode Character Database; its licence notice
+is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), which the release archive also carries.

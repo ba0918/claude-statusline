@@ -59,3 +59,6 @@ mod がなければ、マーカーは何も表示しません。
 
 MIT または Apache-2.0 のどちらかを選べます。[LICENSE-MIT](LICENSE-MIT) と
 [LICENSE-APACHE](LICENSE-APACHE) を参照してください。
+
+文字幅の表は Unicode Character Database から作っています。そのライセンスの表記は
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) にあり、リリースのアーカイブにも同梱しています。
