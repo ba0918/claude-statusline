@@ -1,0 +1,36 @@
+{
+  "session_id": "00000000-0000-4000-8000-000000000000",
+  "cwd": ".",
+  "workspace": {"current_dir": ".", "project_dir": "."},
+  "model": {"id": "claude-opus-5", "display_name": "Opus 5 (1M context)"},
+  "effort": {"level": "high"},
+  "thinking": {"enabled": true},
+  "fast_mode": false,
+  "version": "2.1.332",
+  "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700,
+    "context_window_size": 1000000
+  },
+  "rate_limits": {
+    "five_hour": {"used_percentage": 5, "resets_at": 1764003000},
+    "seven_day": {"used_percentage": 58, "resets_at": 1764296352}
+  },
+  "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820,
+    "recache_tokens_if_cold": 263000,
+    "misses": 1,
+    "last_miss_cause": {"causes": ["tools_changed"]}
+  },
+  "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+  },
+  "pr": {"number": 42, "review_state": "approved"}
+}
