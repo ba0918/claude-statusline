@@ -5,6 +5,8 @@ follow [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+## [0.1.0] - 2026-11-29
+
 - The `claude-statusline` command: set as Claude Code's `statusLine` command, it reads the
   session state on standard input and prints the place line (project, branch, worktree, file
   counts, lines changed, pull request), the budget line (model, effort, five-hour and seven-day
@@ -24,3 +26,5 @@ follow [Semantic Versioning](https://semver.org/).
   - an argument other than `--version` and `--help` is refused with exit status 2.
 - Markers for the claude-mods mod, invisible without it: the cache expiry, the slot for the
   Fable allowance at the end of the budget line, and the start of the warning row.
+
+[0.1.0]: https://github.com/ba0918/claude-statusline/releases/tag/v0.1.0
