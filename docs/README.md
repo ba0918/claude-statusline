@@ -8,7 +8,7 @@ also exist in Japanese is in [Repository conventions](spec/repository-convention
 What the repository and the program must do. These state present requirements.
 
 - [Repository conventions](spec/repository-conventions.md): document languages, the agent entry
-  point.
+  point, the licence, releases.
 - [Status line](spec/status-line.md): what the command reads and the lines it prints.
 - [Status line rendering](spec/status-line-rendering.md): numbers, meters, colours, icons,
   display width and truncation.
