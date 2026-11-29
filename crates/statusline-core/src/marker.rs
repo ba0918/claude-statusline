@@ -43,10 +43,7 @@ pub(crate) fn kind(marker: &str) -> Option<Kind> {
 pub fn strip(line: &str) -> String {
     tokens(line)
         .filter(|t| !matches!(t, Token::Marker(_)))
-        .map(|t| match t {
-            Token::Sgr(s) | Token::Marker(s) => s.to_owned(),
-            Token::Char(c) => c.to_string(),
-        })
+        .map(Token::text)
         .collect()
 }
 
