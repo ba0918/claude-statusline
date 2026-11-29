@@ -67,14 +67,9 @@ fn help_prints_usage_to_stdout() {
 
 #[test]
 fn an_unknown_argument_exits_2_with_nothing_on_stdout() {
-    let out = run_with(
-        {
-            let mut cmd = command();
-            cmd.arg("--bogus");
-            cmd
-        },
-        b"{}",
-    );
+    // No input is written: the command refuses before reading any, and writing
+    // to a pipe it has already closed would fail the test instead.
+    let out = command().arg("--bogus").output().expect("runs");
     assert_eq!(out.status.code(), Some(2));
     assert!(out.stdout.is_empty());
     assert!(String::from_utf8_lossy(&out.stderr).starts_with("usage: claude-statusline"));
