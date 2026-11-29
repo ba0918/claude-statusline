@@ -3,4 +3,5 @@
 #![deny(clippy::print_stdout, clippy::print_stderr)]
 
 mod eaw_table;
+mod format;
 pub mod text;
