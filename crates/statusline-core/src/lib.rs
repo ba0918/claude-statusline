@@ -3,6 +3,7 @@
 #![deny(clippy::print_stdout, clippy::print_stderr)]
 
 mod eaw_table;
+pub mod files;
 mod format;
 pub mod input;
 mod meter;
