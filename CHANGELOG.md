@@ -5,6 +5,8 @@ follow [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+## [0.1.1] - 2026-11-30
+
 - The release archive carries `THIRD_PARTY_NOTICES.md` beside the binary: the Unicode License V3
   notice for the character width table, which is derived from the Unicode Character Database.
 
@@ -30,4 +32,5 @@ follow [Semantic Versioning](https://semver.org/).
 - Markers for the claude-mods mod, invisible without it: the cache expiry, the slot for the
   Fable allowance at the end of the budget line, and the start of the warning row.
 
+[0.1.1]: https://github.com/ba0918/claude-statusline/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/ba0918/claude-statusline/releases/tag/v0.1.0

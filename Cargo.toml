@@ -5,7 +5,7 @@ resolver = "3"
 # The version lives here and nowhere else; every package inherits it, and
 # `claude-statusline --version` prints it.
 [workspace.package]
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 # The same as the pinned toolchain, so the checks that build with the pin also
 # check this declaration.
