@@ -1,0 +1,144 @@
+# The checks of docs/spec/repository-conventions.md, on every push and pull request, and
+# the release that follows them on main.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+# Read-only by default; the release job alone widens its own permissions.
+permissions:
+  contents: read
+
+# A newer push supersedes an older run of the checks, except on main, where a run may be
+# releasing and is never cancelled part-way.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  CARGO_TERM_COLOR: always
+  # The only target a release is built for: dotfiles installs on Linux x86_64 only.
+  PUBLISHED_TARGET: x86_64-unknown-linux-musl
+
+jobs:
+  check:
+    name: Check (${{ matrix.target }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    # The published binary is the musl one; a suite that passes against glibc alone is
+    # not evidence about what is shipped.
+    strategy:
+      fail-fast: false
+      matrix:
+        target:
+          - x86_64-unknown-linux-gnu
+          - x86_64-unknown-linux-musl
+
+    env:
+      TARGET: ${{ matrix.target }}
+
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      # rustup reads rust-toolchain.toml: the pinned version, rustfmt, clippy and both targets.
+      - name: Install the pinned toolchain
+        run: |
+          rustup toolchain install
+          rustc --version
+          cargo --version
+
+      # Formatting does not depend on the target, so one of the two runs it.
+      - name: cargo fmt
+        if: matrix.target == 'x86_64-unknown-linux-gnu'
+        run: cargo fmt --all --check
+
+      - name: cargo clippy
+        run: cargo clippy --workspace --all-targets --locked --target "$TARGET" -- -D warnings
+
+      - name: cargo test
+        run: cargo test --workspace --locked --target "$TARGET"
+
+  release:
+    # Runs on every push to main once the checks pass, and releases nothing unless the
+    # manifest's version has a dated changelog heading and a comparison link and no tag
+    # yet: a release is cut by promoting the changelog in a commit of its own.
+    name: Release
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    # Releases run one at a time, and a running one is never cancelled.
+    concurrency:
+      group: release
+      cancel-in-progress: false
+
+    # The only job that writes: it creates the tag and the release.
+    permissions:
+      contents: write  # creates the tag and the release, and uploads its files
+
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Decide whether this commit is a release
+        id: decide
+        run: scripts/release/decide.sh .
+
+      - name: Install the pinned toolchain
+        if: steps.decide.outputs.release == 'true'
+        run: |
+          rustup toolchain install
+          rustc --version
+
+      # The binary checked and packed is the one that will be published, not a host build.
+      - name: Build, check and pack the binary
+        id: package
+        if: steps.decide.outputs.release == 'true'
+        env:
+          VERSION: ${{ steps.decide.outputs.version }}
+        run: |
+          cargo build --release --locked -p claude-statusline --target "$PUBLISHED_TARGET"
+          archive=$(scripts/release/package.sh "$VERSION" "$PUBLISHED_TARGET" \
+            "target/$PUBLISHED_TARGET/release/claude-statusline" dist)
+          echo "archive=$archive" >> "$GITHUB_OUTPUT"
+
+      - name: Take the release notes from the changelog
+        if: steps.decide.outputs.release == 'true'
+        env:
+          VERSION: ${{ steps.decide.outputs.version }}
+        run: scripts/release/notes.sh "$VERSION" CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+
+      - name: Create the tag and the release
+        if: steps.decide.outputs.release == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.decide.outputs.version }}
+          ARCHIVE: ${{ steps.package.outputs.archive }}
+        run: |
+          gh release create "v$VERSION" \
+            --title "v$VERSION" \
+            --notes-file "$RUNNER_TEMP/notes.md" \
+            --target "$GITHUB_SHA" \
+            "dist/$ARCHIVE" "dist/$ARCHIVE.sha256"
+
+      # A release whose files failed to upload would leave an installer with nothing to
+      # fetch, so what the release now carries is read back rather than assumed.
+      - name: Check that the release carries the archive and its checksum
+        if: steps.decide.outputs.release == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.decide.outputs.version }}
+          ARCHIVE: ${{ steps.package.outputs.archive }}
+        run: scripts/release/verify.sh "v$VERSION" "$ARCHIVE"

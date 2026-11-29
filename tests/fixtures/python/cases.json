@@ -1,0 +1,6530 @@
+[
+ {
+  "name": "typical (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mdotfiles\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[2madd\u001b[0m \u001b[97m1\u001b[0m \u001b[2mmod\u001b[0m \u001b[97m3\u001b[0m \u001b[2mdel\u001b[0m \u001b[97m2\u001b[0m \u001b[2m?\u001b[0m \u001b[97m4\u001b[0m \u001b[2m│\u001b[0m \u001b[92m+182\u001b[0m \u001b[91m-47\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m5%\u001b[0m \u001b[2m50m\u001b[0m \u001b[2m│\u001b[0m \u001b[2m7d\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m \u001b[2m3d10h\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m█▌    \u001b[0m \u001b[38;2;140;194;74m26%\u001b[0m \u001b[2m263.7K\u001b[0m \u001b[2m│\u001b[0m 💾 \u001b[92m99%\u001b[0m \u001b[2mwarm\u001b[0m \u001b[92m47m\u001b[0m\u001b[2m/1h\u001b[0m \u001b[2m│\u001b[0m 💰 \u001b[93m$6.02\u001b[0m \u001b[2m│\u001b[0m ⏳ \u001b[95m16m\u001b[0m"
+  ]
+ },
+ {
+  "name": "typical (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 dotfiles │ 🌿 main │ add 1 mod 3 del 2 ? 4 │ +182 -47",
+   "★  Opus 5 1M · high │ 5h 5% 50m │ 7d 58% 3d10h",
+   "📜 26% 263.7K │ 💾 99% warm 47m/1h │ 💰 $6.02 │ ⏳ 16m"
+  ]
+ },
+ {
+  "name": "empty object (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": null,
+  "file_counts": null,
+  "input": {},
+  "lines": [
+   "",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m"
+  ]
+ },
+ {
+  "name": "empty object (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": null,
+  "file_counts": null,
+  "input": {},
+  "lines": [
+   "",
+   "★  ?"
+  ]
+ },
+ {
+  "name": "no root and no branch (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": null,
+  "file_counts": null,
+  "input": {
+   "model": {
+    "display_name": "Opus"
+   }
+  },
+  "lines": [
+   "",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus\u001b[0m"
+  ]
+ },
+ {
+  "name": "no root and no branch (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": null,
+  "file_counts": null,
+  "input": {
+   "model": {
+    "display_name": "Opus"
+   }
+  },
+  "lines": [
+   "",
+   "★  Opus"
+  ]
+ },
+ {
+  "name": "only cwd (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "feature/x",
+  "file_counts": null,
+  "input": {
+   "cwd": "/work/project"
+  },
+  "lines": [
+   "📁 \u001b[97mproject\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mfeature/x\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m"
+  ]
+ },
+ {
+  "name": "only cwd (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "feature/x",
+  "file_counts": null,
+  "input": {
+   "cwd": "/work/project"
+  },
+  "lines": [
+   "📁 project │ 🌿 feature/x",
+   "★  ?"
+  ]
+ },
+ {
+  "name": "empty project_dir falls to cwd (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": ""
+   },
+   "cwd": "/work/other"
+  },
+  "lines": [
+   "📁 \u001b[97mother\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m"
+  ]
+ },
+ {
+  "name": "empty project_dir falls to cwd (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": ""
+   },
+   "cwd": "/work/other"
+  },
+  "lines": [
+   "📁 other │ 🌿 main",
+   "★  ?"
+  ]
+ },
+ {
+  "name": "root directory has no name (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/"
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m"
+  ]
+ },
+ {
+  "name": "root directory has no name (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/"
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?"
+  ]
+ },
+ {
+  "name": "trailing slash removed (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/work/repo/"
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mrepo\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m"
+  ]
+ },
+ {
+  "name": "trailing slash removed (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/work/repo/"
+   }
+  },
+  "lines": [
+   "📁 repo │ 🌿 main",
+   "★  ?"
+  ]
+ },
+ {
+  "name": "worktree with a name (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cwd": "/w/r",
+   "worktree": {
+    "name": "wt-1"
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mr\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m 🌲 \u001b[96mwt-1\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m"
+  ]
+ },
+ {
+  "name": "worktree with a name (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cwd": "/w/r",
+   "worktree": {
+    "name": "wt-1"
+   }
+  },
+  "lines": [
+   "📁 r │ 🌿 main │ 🌲 wt-1",
+   "★  ?"
+  ]
+ },
+ {
+  "name": "worktree without a name (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cwd": "/w/r",
+   "worktree": {
+    "path": "/w/r/.wt"
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mr\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m 🌲 \u001b[96m?\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m"
+  ]
+ },
+ {
+  "name": "worktree without a name (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cwd": "/w/r",
+   "worktree": {
+    "path": "/w/r/.wt"
+   }
+  },
+  "lines": [
+   "📁 r │ 🌿 main │ 🌲 ?",
+   "★  ?"
+  ]
+ },
+ {
+  "name": "empty worktree (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cwd": "/w/r",
+   "worktree": {}
+  },
+  "lines": [
+   "📁 \u001b[97mr\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m"
+  ]
+ },
+ {
+  "name": "empty worktree (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cwd": "/w/r",
+   "worktree": {}
+  },
+  "lines": [
+   "📁 r │ 🌿 main",
+   "★  ?"
+  ]
+ },
+ {
+  "name": "file counts each kind (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 0,
+   "mod": 5,
+   "del": 0,
+   "new": 1
+  },
+  "input": {
+   "cwd": "/w/r"
+  },
+  "lines": [
+   "📁 \u001b[97mr\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[2mmod\u001b[0m \u001b[97m5\u001b[0m \u001b[2m?\u001b[0m \u001b[97m1\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m"
+  ]
+ },
+ {
+  "name": "file counts each kind (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 0,
+   "mod": 5,
+   "del": 0,
+   "new": 1
+  },
+  "input": {
+   "cwd": "/w/r"
+  },
+  "lines": [
+   "📁 r │ 🌿 main │ mod 5 ? 1",
+   "★  ?"
+  ]
+ },
+ {
+  "name": "file counts all zero (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 0,
+   "mod": 0,
+   "del": 0,
+   "new": 0
+  },
+  "input": {
+   "cwd": "/w/r"
+  },
+  "lines": [
+   "📁 \u001b[97mr\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m"
+  ]
+ },
+ {
+  "name": "file counts all zero (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 0,
+   "mod": 0,
+   "del": 0,
+   "new": 0
+  },
+  "input": {
+   "cwd": "/w/r"
+  },
+  "lines": [
+   "📁 r │ 🌿 main",
+   "★  ?"
+  ]
+ },
+ {
+  "name": "lines added only (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cwd": "/w/r",
+   "cost": {
+    "total_lines_added": 3,
+    "total_lines_removed": 0
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mr\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[92m+3\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m"
+  ]
+ },
+ {
+  "name": "lines added only (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cwd": "/w/r",
+   "cost": {
+    "total_lines_added": 3,
+    "total_lines_removed": 0
+   }
+  },
+  "lines": [
+   "📁 r │ 🌿 main │ +3",
+   "★  ?"
+  ]
+ },
+ {
+  "name": "lines removed only (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cwd": "/w/r",
+   "cost": {
+    "total_lines_removed": 9
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mr\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[91m-9\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m"
+  ]
+ },
+ {
+  "name": "lines removed only (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cwd": "/w/r",
+   "cost": {
+    "total_lines_removed": 9
+   }
+  },
+  "lines": [
+   "📁 r │ 🌿 main │ -9",
+   "★  ?"
+  ]
+ },
+ {
+  "name": "model without effort (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "model": {
+    "display_name": "Sonnet 5"
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mSonnet 5\u001b[0m"
+  ]
+ },
+ {
+  "name": "model without effort (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "model": {
+    "display_name": "Sonnet 5"
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  Sonnet 5"
+  ]
+ },
+ {
+  "name": "empty effort level (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "model": {
+    "display_name": "Sonnet 5"
+   },
+   "effort": {
+    "level": ""
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mSonnet 5\u001b[0m"
+  ]
+ },
+ {
+  "name": "empty effort level (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "model": {
+    "display_name": "Sonnet 5"
+   },
+   "effort": {
+    "level": ""
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  Sonnet 5"
+  ]
+ },
+ {
+  "name": "thinking off and fast (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "model": {
+    "display_name": "Opus 5"
+   },
+   "effort": {
+    "level": "max"
+   },
+   "thinking": {
+    "enabled": false
+   },
+   "fast_mode": true
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 \u001b[2m·\u001b[0m\u001b[96m\u001b[1m max\u001b[0m \u001b[2mno-think\u001b[0m ⚡"
+  ]
+ },
+ {
+  "name": "thinking off and fast (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "model": {
+    "display_name": "Opus 5"
+   },
+   "effort": {
+    "level": "max"
+   },
+   "thinking": {
+    "enabled": false
+   },
+   "fast_mode": true
+  },
+  "lines": [
+   "🌿 main",
+   "★  Opus 5 · max no-think ⚡"
+  ]
+ },
+ {
+  "name": "thinking on, fast off (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "model": {
+    "display_name": "Opus 5"
+   },
+   "thinking": {
+    "enabled": true
+   },
+   "fast_mode": false
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5\u001b[0m"
+  ]
+ },
+ {
+  "name": "thinking on, fast off (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "model": {
+    "display_name": "Opus 5"
+   },
+   "thinking": {
+    "enabled": true
+   },
+   "fast_mode": false
+  },
+  "lines": [
+   "🌿 main",
+   "★  Opus 5"
+  ]
+ },
+ {
+  "name": "5h used 0 no reset (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 0
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m0%\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h used 0 no reset (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 0
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 0%"
+  ]
+ },
+ {
+  "name": "5h used 0.4 no reset (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 0.4
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m0%\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h used 0.4 no reset (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 0.4
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 0%"
+  ]
+ },
+ {
+  "name": "5h used 25 no reset (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m25%\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h used 25 no reset (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 25%"
+  ]
+ },
+ {
+  "name": "5h used 57.5 no reset (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 57.5
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h used 57.5 no reset (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 57.5
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 58%"
+  ]
+ },
+ {
+  "name": "5h used 58.5 no reset (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 58.5
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h used 58.5 no reset (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 58.5
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 58%"
+  ]
+ },
+ {
+  "name": "5h used 59.9 no reset (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 59.9
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m60%\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h used 59.9 no reset (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 59.9
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 60%"
+  ]
+ },
+ {
+  "name": "5h used 60 no reset (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 60
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;220;200;60m60%\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h used 60 no reset (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 60
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 60%"
+  ]
+ },
+ {
+  "name": "5h used 75 no reset (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 75
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;220;200;60m75%\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h used 75 no reset (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 75
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 75%"
+  ]
+ },
+ {
+  "name": "5h used 79.9 no reset (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 79.9
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;220;200;60m80%\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h used 79.9 no reset (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 79.9
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 80%"
+  ]
+ },
+ {
+  "name": "5h used 80 no reset (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 80
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[1;38;2;220;60;60m80%\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h used 80 no reset (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 80
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 80%"
+  ]
+ },
+ {
+  "name": "5h used 100 no reset (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 100
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[0m \u001b[1;38;2;220;60;60m100%\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h used 100 no reset (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 100
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 100%"
+  ]
+ },
+ {
+  "name": "5h used 150 no reset (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 150
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[38;2;140;194;74;48;2;55;55;55m▀\u001b[0m \u001b[1;38;2;220;60;60m150%\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h used 150 no reset (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 150
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 150%"
+  ]
+ },
+ {
+  "name": "5h used -5 no reset (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": -5
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m-5%\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h used -5 no reset (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": -5
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h -5%"
+  ]
+ },
+ {
+  "name": "pace used 44.9 elapsed 50 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 44.9,
+     "resets_at": 1764009000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m45%\u001b[0m \u001b[2m2h30m\u001b[0m"
+  ]
+ },
+ {
+  "name": "pace used 44.9 elapsed 50 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 44.9,
+     "resets_at": 1764009000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 45% 2h30m"
+  ]
+ },
+ {
+  "name": "pace used 45 elapsed 50 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 45,
+     "resets_at": 1764009000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;220;200;60;48;2;40;80;130m▀\u001b[38;2;220;200;60;48;2;40;80;130m▀\u001b[38;2;220;200;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m45%\u001b[0m \u001b[2m2h30m\u001b[0m"
+  ]
+ },
+ {
+  "name": "pace used 45 elapsed 50 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 45,
+     "resets_at": 1764009000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 45% 2h30m"
+  ]
+ },
+ {
+  "name": "pace used 50 elapsed 50 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 50,
+     "resets_at": 1764009000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;220;200;60;48;2;40;80;130m▀\u001b[38;2;220;200;60;48;2;40;80;130m▀\u001b[38;2;220;200;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m50%\u001b[0m \u001b[2m2h30m\u001b[0m"
+  ]
+ },
+ {
+  "name": "pace used 50 elapsed 50 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 50,
+     "resets_at": 1764009000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 50% 2h30m"
+  ]
+ },
+ {
+  "name": "pace used 55 elapsed 50 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 55,
+     "resets_at": 1764009000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;220;200;60;48;2;40;80;130m▀\u001b[38;2;220;200;60;48;2;40;80;130m▀\u001b[38;2;220;200;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m55%\u001b[0m \u001b[2m2h30m\u001b[0m"
+  ]
+ },
+ {
+  "name": "pace used 55 elapsed 50 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 55,
+     "resets_at": 1764009000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 55% 2h30m"
+  ]
+ },
+ {
+  "name": "pace used 55.1 elapsed 50 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 55.1,
+     "resets_at": 1764009000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m55%\u001b[0m \u001b[2m2h30m\u001b[0m"
+  ]
+ },
+ {
+  "name": "pace used 55.1 elapsed 50 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 55.1,
+     "resets_at": 1764009000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 55% 2h30m"
+  ]
+ },
+ {
+  "name": "5h elapsed from 18000 s left (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1764018000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;220;60;60;48;2;55;55;55m▀\u001b[38;2;220;60;60;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m30%\u001b[0m \u001b[2m5h00m\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h elapsed from 18000 s left (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1764018000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 30% 5h00m"
+  ]
+ },
+ {
+  "name": "5h elapsed from 17999 s left (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1764017999.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m30%\u001b[0m \u001b[2m4h59m\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h elapsed from 17999 s left (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1764017999.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 30% 4h59m"
+  ]
+ },
+ {
+  "name": "5h elapsed from 16500 s left (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1764016500.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m30%\u001b[0m \u001b[2m4h35m\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h elapsed from 16500 s left (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1764016500.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 30% 4h35m"
+  ]
+ },
+ {
+  "name": "5h elapsed from 13500 s left (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1764013500.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;220;200;60;48;2;40;80;130m▀\u001b[38;2;220;200;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m30%\u001b[0m \u001b[2m3h45m\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h elapsed from 13500 s left (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1764013500.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 30% 3h45m"
+  ]
+ },
+ {
+  "name": "5h elapsed from 4500 s left (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1764004500.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m30%\u001b[0m \u001b[2m1h15m\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h elapsed from 4500 s left (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1764004500.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 30% 1h15m"
+  ]
+ },
+ {
+  "name": "5h elapsed from 0 s left (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1764000000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[0m \u001b[38;2;140;194;74m30%\u001b[0m \u001b[2mnow\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h elapsed from 0 s left (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1764000000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 30% now"
+  ]
+ },
+ {
+  "name": "5h elapsed from -100 s left (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1763999900.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[0m \u001b[38;2;140;194;74m30%\u001b[0m \u001b[2mnow\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h elapsed from -100 s left (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1763999900.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 30% now"
+  ]
+ },
+ {
+  "name": "5h elapsed from 20000 s left (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1764020000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;220;60;60;48;2;55;55;55m▀\u001b[38;2;220;60;60;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m30%\u001b[0m \u001b[2m5h33m\u001b[0m"
+  ]
+ },
+ {
+  "name": "5h elapsed from 20000 s left (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 30,
+     "resets_at": 1764020000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 30% 5h33m"
+  ]
+ },
+ {
+  "name": "seven day only (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764295000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m7d\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m \u001b[2m3d09h\u001b[0m"
+  ]
+ },
+ {
+  "name": "seven day only (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764295000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 7d 58% 3d09h"
+  ]
+ },
+ {
+  "name": "both windows (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 12,
+     "resets_at": 1764000600.25
+    },
+    "seven_day": {
+     "used_percentage": 40,
+     "resets_at": 1764259200.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[0m \u001b[38;2;140;194;74m12%\u001b[0m \u001b[2m10m\u001b[0m \u001b[2m│\u001b[0m \u001b[2m7d\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m40%\u001b[0m \u001b[2m3d00h\u001b[0m"
+  ]
+ },
+ {
+  "name": "both windows (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 12,
+     "resets_at": 1764000600.25
+    },
+    "seven_day": {
+     "used_percentage": 40,
+     "resets_at": 1764259200.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 12% 10m │ 7d 40% 3d00h"
+  ]
+ },
+ {
+  "name": "reset 0 s ahead (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764000000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2mnow\u001b[0m"
+  ]
+ },
+ {
+  "name": "reset 0 s ahead (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764000000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 10% now"
+  ]
+ },
+ {
+  "name": "reset -10 s ahead (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1763999990.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2mnow\u001b[0m"
+  ]
+ },
+ {
+  "name": "reset -10 s ahead (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1763999990.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 10% now"
+  ]
+ },
+ {
+  "name": "reset 0.5 s ahead (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764000000.75
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2mnow\u001b[0m"
+  ]
+ },
+ {
+  "name": "reset 0.5 s ahead (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764000000.75
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 10% now"
+  ]
+ },
+ {
+  "name": "reset 30 s ahead (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764000030.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m30s\u001b[0m"
+  ]
+ },
+ {
+  "name": "reset 30 s ahead (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764000030.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 10% 30s"
+  ]
+ },
+ {
+  "name": "reset 59.9 s ahead (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764000060.15
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m59s\u001b[0m"
+  ]
+ },
+ {
+  "name": "reset 59.9 s ahead (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764000060.15
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 10% 59s"
+  ]
+ },
+ {
+  "name": "reset 60 s ahead (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764000060.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m1m\u001b[0m"
+  ]
+ },
+ {
+  "name": "reset 60 s ahead (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764000060.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 10% 1m"
+  ]
+ },
+ {
+  "name": "reset 3599 s ahead (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764003599.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m59m\u001b[0m"
+  ]
+ },
+ {
+  "name": "reset 3599 s ahead (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764003599.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 10% 59m"
+  ]
+ },
+ {
+  "name": "reset 3600 s ahead (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764003600.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m1h00m\u001b[0m"
+  ]
+ },
+ {
+  "name": "reset 3600 s ahead (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764003600.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 10% 1h00m"
+  ]
+ },
+ {
+  "name": "reset 3661 s ahead (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764003661.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m1h01m\u001b[0m"
+  ]
+ },
+ {
+  "name": "reset 3661 s ahead (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764003661.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 10% 1h01m"
+  ]
+ },
+ {
+  "name": "reset 86399 s ahead (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764086399.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;220;60;60;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m23h59m\u001b[0m"
+  ]
+ },
+ {
+  "name": "reset 86399 s ahead (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764086399.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 10% 23h59m"
+  ]
+ },
+ {
+  "name": "reset 86400 s ahead (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764086400.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;220;60;60;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m1d00h\u001b[0m"
+  ]
+ },
+ {
+  "name": "reset 86400 s ahead (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764086400.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 10% 1d00h"
+  ]
+ },
+ {
+  "name": "reset 295000 s ahead (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764295000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;220;60;60;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m3d09h\u001b[0m"
+  ]
+ },
+ {
+  "name": "reset 295000 s ahead (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 10,
+     "resets_at": 1764295000.25
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ? │ 5h 10% 3d09h"
+  ]
+ },
+ {
+  "name": "context 0 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 0
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m      \u001b[0m \u001b[38;2;140;194;74m0%\u001b[0m"
+  ]
+ },
+ {
+  "name": "context 0 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 0
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 0%"
+  ]
+ },
+ {
+  "name": "context 1 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 1
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m      \u001b[0m \u001b[38;2;140;194;74m1%\u001b[0m"
+  ]
+ },
+ {
+  "name": "context 1 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 1
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 1%"
+  ]
+ },
+ {
+  "name": "context 2 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 2
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m      \u001b[0m \u001b[38;2;140;194;74m2%\u001b[0m"
+  ]
+ },
+ {
+  "name": "context 2 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 2
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 2%"
+  ]
+ },
+ {
+  "name": "context 12.5 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 12.5
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m▊     \u001b[0m \u001b[38;2;140;194;74m12%\u001b[0m"
+  ]
+ },
+ {
+  "name": "context 12.5 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 12.5
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 12%"
+  ]
+ },
+ {
+  "name": "context 26 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 26
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m█▌    \u001b[0m \u001b[38;2;140;194;74m26%\u001b[0m"
+  ]
+ },
+ {
+  "name": "context 26 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 26
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 26%"
+  ]
+ },
+ {
+  "name": "context 49.9 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 49.9
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m██▉   \u001b[0m \u001b[38;2;140;194;74m50%\u001b[0m"
+  ]
+ },
+ {
+  "name": "context 49.9 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 49.9
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 50%"
+  ]
+ },
+ {
+  "name": "context 50 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 50
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;220;200;60m███   \u001b[0m \u001b[38;2;220;200;60m50%\u001b[0m"
+  ]
+ },
+ {
+  "name": "context 50 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 50
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 50%"
+  ]
+ },
+ {
+  "name": "context 79.9 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 79.9
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;220;200;60m████▊ \u001b[0m \u001b[38;2;220;200;60m80%\u001b[0m"
+  ]
+ },
+ {
+  "name": "context 79.9 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 79.9
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 80%"
+  ]
+ },
+ {
+  "name": "context 80 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 80
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;1;38;2;220;60;60m████▊ \u001b[0m \u001b[1;38;2;220;60;60m80%\u001b[0m"
+  ]
+ },
+ {
+  "name": "context 80 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 80
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 80%"
+  ]
+ },
+ {
+  "name": "context 99 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 99
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;1;38;2;220;60;60m█████▉\u001b[0m \u001b[1;38;2;220;60;60m99%\u001b[0m"
+  ]
+ },
+ {
+  "name": "context 99 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 99
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 99%"
+  ]
+ },
+ {
+  "name": "context 100 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 100
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;1;38;2;220;60;60m██████\u001b[0m \u001b[1;38;2;220;60;60m100%\u001b[0m"
+  ]
+ },
+ {
+  "name": "context 100 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 100
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 100%"
+  ]
+ },
+ {
+  "name": "context 120 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 120
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;1;38;2;220;60;60m██████\u001b[0m \u001b[1;38;2;220;60;60m120%\u001b[0m"
+  ]
+ },
+ {
+  "name": "context 120 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 120
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 120%"
+  ]
+ },
+ {
+  "name": "context -3 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": -3
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m      \u001b[0m \u001b[38;2;140;194;74m-3%\u001b[0m"
+  ]
+ },
+ {
+  "name": "context -3 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": -3
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 -3%"
+  ]
+ },
+ {
+  "name": "tokens 0 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 0
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m▌     \u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m"
+  ]
+ },
+ {
+  "name": "tokens 0 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 0
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 10%"
+  ]
+ },
+ {
+  "name": "tokens 1 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 1
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m▌     \u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m1\u001b[0m"
+  ]
+ },
+ {
+  "name": "tokens 1 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 1
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 10% 1"
+  ]
+ },
+ {
+  "name": "tokens 999 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 999
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m▌     \u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m999\u001b[0m"
+  ]
+ },
+ {
+  "name": "tokens 999 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 999
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 10% 999"
+  ]
+ },
+ {
+  "name": "tokens 1000 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 1000
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m▌     \u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m1.0K\u001b[0m"
+  ]
+ },
+ {
+  "name": "tokens 1000 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 1000
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 10% 1.0K"
+  ]
+ },
+ {
+  "name": "tokens 999999 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 999999
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m▌     \u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m1000.0K\u001b[0m"
+  ]
+ },
+ {
+  "name": "tokens 999999 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 999999
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 10% 1000.0K"
+  ]
+ },
+ {
+  "name": "tokens 263700 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 263700
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m▌     \u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m263.7K\u001b[0m"
+  ]
+ },
+ {
+  "name": "tokens 263700 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 263700
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 10% 263.7K"
+  ]
+ },
+ {
+  "name": "tokens 1000000 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 1000000
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m▌     \u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m1.0M\u001b[0m"
+  ]
+ },
+ {
+  "name": "tokens 1000000 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 1000000
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 10% 1.0M"
+  ]
+ },
+ {
+  "name": "tokens 1234567 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 1234567
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m▌     \u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m1.2M\u001b[0m"
+  ]
+ },
+ {
+  "name": "tokens 1234567 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 1234567
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 10% 1.2M"
+  ]
+ },
+ {
+  "name": "tokens 99950 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 99950
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m▌     \u001b[0m \u001b[38;2;140;194;74m10%\u001b[0m \u001b[2m100.0K\u001b[0m"
+  ]
+ },
+ {
+  "name": "tokens 99950 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "context_window": {
+    "used_percentage": 10,
+    "total_input_tokens": 99950
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "📜 10% 100.0K"
+  ]
+ },
+ {
+  "name": "cache not observed (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": false,
+    "hit_ratio": 0
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m"
+  ]
+ },
+ {
+  "name": "cache not observed (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": false,
+    "hit_ratio": 0
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?"
+  ]
+ },
+ {
+  "name": "hit ratio 0 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0,
+    "warm": false
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "💾 \u001b[2m0%\u001b[0m \u001b[93mcold\u001b[0m"
+  ]
+ },
+ {
+  "name": "hit ratio 0 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0,
+    "warm": false
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "💾 0% cold"
+  ]
+ },
+ {
+  "name": "hit ratio 0.19 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.19,
+    "warm": false
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "💾 \u001b[2m19%\u001b[0m \u001b[93mcold\u001b[0m"
+  ]
+ },
+ {
+  "name": "hit ratio 0.19 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.19,
+    "warm": false
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "💾 19% cold"
+  ]
+ },
+ {
+  "name": "hit ratio 0.2 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.2,
+    "warm": false
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "💾 \u001b[93m20%\u001b[0m \u001b[93mcold\u001b[0m"
+  ]
+ },
+ {
+  "name": "hit ratio 0.2 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.2,
+    "warm": false
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "💾 20% cold"
+  ]
+ },
+ {
+  "name": "hit ratio 0.495 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.495,
+    "warm": false
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "💾 \u001b[93m50%\u001b[0m \u001b[93mcold\u001b[0m"
+  ]
+ },
+ {
+  "name": "hit ratio 0.495 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.495,
+    "warm": false
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "💾 50% cold"
+  ]
+ },
+ {
+  "name": "hit ratio 0.5 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.5,
+    "warm": false
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "💾 \u001b[92m50%\u001b[0m \u001b[93mcold\u001b[0m"
+  ]
+ },
+ {
+  "name": "hit ratio 0.5 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.5,
+    "warm": false
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "💾 50% cold"
+  ]
+ },
+ {
+  "name": "hit ratio 1 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 1,
+    "warm": false
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "💾 \u001b[92m100%\u001b[0m \u001b[93mcold\u001b[0m"
+  ]
+ },
+ {
+  "name": "hit ratio 1 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 1,
+    "warm": false
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "💾 100% cold"
+  ]
+ },
+ {
+  "name": "hit ratio 1.5 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 1.5,
+    "warm": false
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "💾 \u001b[92m150%\u001b[0m \u001b[93mcold\u001b[0m"
+  ]
+ },
+ {
+  "name": "hit ratio 1.5 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 1.5,
+    "warm": false
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "💾 150% cold"
+  ]
+ },
+ {
+  "name": "cold with recache (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "warm": false,
+    "recache_tokens_if_cold": 120500
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "\u001b[93mcold\u001b[0m \u001b[2m120.5K\u001b[0m"
+  ]
+ },
+ {
+  "name": "cold with recache (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "warm": false,
+    "recache_tokens_if_cold": 120500
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "cold 120.5K"
+  ]
+ },
+ {
+  "name": "cold with zero recache (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "warm": false,
+    "recache_tokens_if_cold": 0
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "\u001b[93mcold\u001b[0m"
+  ]
+ },
+ {
+  "name": "cold with zero recache (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "warm": false,
+    "recache_tokens_if_cold": 0
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "cold"
+  ]
+ },
+ {
+  "name": "warm without expiry (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "warm": true
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m"
+  ]
+ },
+ {
+  "name": "warm without expiry (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "warm": true
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?"
+  ]
+ },
+ {
+  "name": "warm without ttl (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "warm": true,
+    "expires_at": 1764000299.25
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "\u001b[2mwarm\u001b[0m \u001b[92m4m\u001b[0m"
+  ]
+ },
+ {
+  "name": "warm without ttl (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "warm": true,
+    "expires_at": 1764000299.25
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "warm 4m"
+  ]
+ },
+ {
+  "name": "warm with empty ttl (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "warm": true,
+    "expires_at": 1764000299.25,
+    "ttl": ""
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "\u001b[2mwarm\u001b[0m \u001b[92m4m\u001b[0m"
+  ]
+ },
+ {
+  "name": "warm with empty ttl (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "warm": true,
+    "expires_at": 1764000299.25,
+    "ttl": ""
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "warm 4m"
+  ]
+ },
+ {
+  "name": "warm expired (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "warm": true,
+    "expires_at": 1763999995.25,
+    "ttl": "5m"
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "\u001b[2mwarm\u001b[0m \u001b[92mnow\u001b[0m\u001b[2m/5m\u001b[0m"
+  ]
+ },
+ {
+  "name": "warm expired (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "warm": true,
+    "expires_at": 1763999995.25,
+    "ttl": "5m"
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "warm now/5m"
+  ]
+ },
+ {
+  "name": "misses without causes (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.4,
+    "warm": false,
+    "misses": 2,
+    "last_miss_cause": {
+     "causes": []
+    }
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "💾 \u001b[93m40%\u001b[0m \u001b[93mcold\u001b[0m \u001b[91mmiss 2\u001b[0m"
+  ]
+ },
+ {
+  "name": "misses without causes (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.4,
+    "warm": false,
+    "misses": 2,
+    "last_miss_cause": {
+     "causes": []
+    }
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "💾 40% cold miss 2"
+  ]
+ },
+ {
+  "name": "cost 0 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_cost_usd": 0
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "💰 \u001b[93m0.0¢\u001b[0m"
+  ]
+ },
+ {
+  "name": "cost 0 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_cost_usd": 0
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "💰 0.0¢"
+  ]
+ },
+ {
+  "name": "cost 0.005 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_cost_usd": 0.005
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "💰 \u001b[93m0.5¢\u001b[0m"
+  ]
+ },
+ {
+  "name": "cost 0.005 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_cost_usd": 0.005
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "💰 0.5¢"
+  ]
+ },
+ {
+  "name": "cost 0.0099 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_cost_usd": 0.0099
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "💰 \u001b[93m1.0¢\u001b[0m"
+  ]
+ },
+ {
+  "name": "cost 0.0099 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_cost_usd": 0.0099
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "💰 1.0¢"
+  ]
+ },
+ {
+  "name": "cost 0.01 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_cost_usd": 0.01
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "💰 \u001b[93m$0.01\u001b[0m"
+  ]
+ },
+ {
+  "name": "cost 0.01 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_cost_usd": 0.01
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "💰 $0.01"
+  ]
+ },
+ {
+  "name": "cost 0.015 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_cost_usd": 0.015
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "💰 \u001b[93m$0.01\u001b[0m"
+  ]
+ },
+ {
+  "name": "cost 0.015 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_cost_usd": 0.015
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "💰 $0.01"
+  ]
+ },
+ {
+  "name": "cost 6.02 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_cost_usd": 6.02
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "💰 \u001b[93m$6.02\u001b[0m"
+  ]
+ },
+ {
+  "name": "cost 6.02 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_cost_usd": 6.02
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "💰 $6.02"
+  ]
+ },
+ {
+  "name": "cost 1234.5 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_cost_usd": 1234.5
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "💰 \u001b[93m$1234.50\u001b[0m"
+  ]
+ },
+ {
+  "name": "cost 1234.5 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_cost_usd": 1234.5
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "💰 $1234.50"
+  ]
+ },
+ {
+  "name": "duration 0 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 0
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "⏳ \u001b[95m0s\u001b[0m"
+  ]
+ },
+ {
+  "name": "duration 0 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 0
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "⏳ 0s"
+  ]
+ },
+ {
+  "name": "duration 999 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 999
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "⏳ \u001b[95m0s\u001b[0m"
+  ]
+ },
+ {
+  "name": "duration 999 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 999
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "⏳ 0s"
+  ]
+ },
+ {
+  "name": "duration 59999 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 59999
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "⏳ \u001b[95m59s\u001b[0m"
+  ]
+ },
+ {
+  "name": "duration 59999 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 59999
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "⏳ 59s"
+  ]
+ },
+ {
+  "name": "duration 60000 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 60000
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "⏳ \u001b[95m1m\u001b[0m"
+  ]
+ },
+ {
+  "name": "duration 60000 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 60000
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "⏳ 1m"
+  ]
+ },
+ {
+  "name": "duration 3599999 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 3599999
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "⏳ \u001b[95m59m\u001b[0m"
+  ]
+ },
+ {
+  "name": "duration 3599999 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 3599999
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "⏳ 59m"
+  ]
+ },
+ {
+  "name": "duration 3600000 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 3600000
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "⏳ \u001b[95m1h00m\u001b[0m"
+  ]
+ },
+ {
+  "name": "duration 3600000 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 3600000
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "⏳ 1h00m"
+  ]
+ },
+ {
+  "name": "duration 8400000 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 8400000
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "⏳ \u001b[95m2h20m\u001b[0m"
+  ]
+ },
+ {
+  "name": "duration 8400000 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 8400000
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "⏳ 2h20m"
+  ]
+ },
+ {
+  "name": "duration 172800000 (colour)",
+  "colour": true,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 172800000
+   }
+  },
+  "lines": [
+   "🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1m?\u001b[0m",
+   "⏳ \u001b[95m48h00m\u001b[0m"
+  ]
+ },
+ {
+  "name": "duration 172800000 (plain)",
+  "colour": false,
+  "width": 200,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "cost": {
+    "total_duration_ms": 172800000
+   }
+  },
+  "lines": [
+   "🌿 main",
+   "★  ?",
+   "⏳ 48h00m"
+  ]
+ },
+ {
+  "name": "typical at width 120 (colour)",
+  "colour": true,
+  "width": 120,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mdotfiles\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[2madd\u001b[0m \u001b[97m1\u001b[0m \u001b[2mmod\u001b[0m \u001b[97m3\u001b[0m \u001b[2mdel\u001b[0m \u001b[97m2\u001b[0m \u001b[2m?\u001b[0m \u001b[97m4\u001b[0m \u001b[2m│\u001b[0m \u001b[92m+182\u001b[0m \u001b[91m-47\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m5%\u001b[0m \u001b[2m50m\u001b[0m \u001b[2m│\u001b[0m \u001b[2m7d\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m \u001b[2m3d10h\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m█▌    \u001b[0m \u001b[38;2;140;194;74m26%\u001b[0m \u001b[2m263.7K\u001b[0m \u001b[2m│\u001b[0m 💾 \u001b[92m99%\u001b[0m \u001b[2mwarm\u001b[0m \u001b[92m47m\u001b[0m\u001b[2m/1h\u001b[0m \u001b[2m│\u001b[0m 💰 \u001b[93m$6.02\u001b[0m \u001b[2m│\u001b[0m ⏳ \u001b[95m16m\u001b[0m"
+  ]
+ },
+ {
+  "name": "typical at width 100 (colour)",
+  "colour": true,
+  "width": 100,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mdotfiles\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[2madd\u001b[0m \u001b[97m1\u001b[0m \u001b[2mmod\u001b[0m \u001b[97m3\u001b[0m \u001b[2mdel\u001b[0m \u001b[97m2\u001b[0m \u001b[2m?\u001b[0m \u001b[97m4\u001b[0m \u001b[2m│\u001b[0m \u001b[92m+182\u001b[0m \u001b[91m-47\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m5%\u001b[0m \u001b[2m50m\u001b[0m \u001b[2m│\u001b[0m \u001b[2m7d\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m \u001b[2m3d10h\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m█▌    \u001b[0m \u001b[38;2;140;194;74m26%\u001b[0m \u001b[2m263.7K\u001b[0m \u001b[2m│\u001b[0m 💾 \u001b[92m99%\u001b[0m \u001b[2mwarm\u001b[0m \u001b[92m47m\u001b[0m\u001b[2m/1h\u001b[0m \u001b[2m│\u001b[0m 💰 \u001b[93m$6.02\u001b[0m \u001b[2m│\u001b[0m ⏳ \u001b[95m16m\u001b[0m"
+  ]
+ },
+ {
+  "name": "typical at width 90 (colour)",
+  "colour": true,
+  "width": 90,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mdotfiles\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[2madd\u001b[0m \u001b[97m1\u001b[0m \u001b[2mmod\u001b[0m \u001b[97m3\u001b[0m \u001b[2mdel\u001b[0m \u001b[97m2\u001b[0m \u001b[2m?\u001b[0m \u001b[97m4\u001b[0m \u001b[2m│\u001b[0m \u001b[92m+182\u001b[0m \u001b[91m-47\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m5%\u001b[0m \u001b[2m50m\u001b[0m \u001b[2m│\u001b[0m \u001b[2m7d\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m \u001b[2m3d10h\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m█▌    \u001b[0m \u001b[38;2;140;194;74m26%\u001b[0m \u001b[2m263.7K\u001b[0m \u001b[2m│\u001b[0m 💾 \u001b[92m99%\u001b[0m \u001b[2mwarm\u001b[0m \u001b[92m47m\u001b[0m\u001b[2m/1h\u001b[0m \u001b[2m│\u001b[0m 💰 \u001b[93m$6.02\u001b[0m \u001b[2m│\u001b[0m ⏳ \u001b[95m16m\u001b[0m"
+  ]
+ },
+ {
+  "name": "typical at width 80 (colour)",
+  "colour": true,
+  "width": 80,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mdotfiles\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[2madd\u001b[0m \u001b[97m1\u001b[0m \u001b[2mmod\u001b[0m \u001b[97m3\u001b[0m \u001b[2mdel\u001b[0m \u001b[97m2\u001b[0m \u001b[2m?\u001b[0m \u001b[97m4\u001b[0m \u001b[2m│\u001b[0m \u001b[92m+182\u001b[0m \u001b[91m-47\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m5%\u001b[0m \u001b[2m50m\u001b[0m \u001b[2m│\u001b[0m \u001b[2m7d\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m \u001b[2m3d10h\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m█▌    \u001b[0m \u001b[38;2;140;194;74m26%\u001b[0m \u001b[2m263.7K\u001b[0m \u001b[2m│\u001b[0m 💾 \u001b[92m99%\u001b[0m \u001b[2mwarm\u001b[0m \u001b[92m47m\u001b[0m\u001b[2m/1h\u001b[0m \u001b[2m│\u001b[0m 💰 \u001b[93m$6.02\u001b[0m \u001b[2m│\u001b[0m ⏳ \u001b[95m16m\u001b[0m"
+  ]
+ },
+ {
+  "name": "typical at width 76 (colour)",
+  "colour": true,
+  "width": 76,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mdotfiles\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[2madd\u001b[0m \u001b[97m1\u001b[0m \u001b[2mmod\u001b[0m \u001b[97m3\u001b[0m \u001b[2mdel\u001b[0m \u001b[97m2\u001b[0m \u001b[2m?\u001b[0m \u001b[97m4\u001b[0m \u001b[2m│\u001b[0m \u001b[92m+182\u001b[0m \u001b[91m-47\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m5%\u001b[0m \u001b[2m50m\u001b[0m \u001b[2m│\u001b[0m \u001b[2m7d\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m \u001b[2m3d10h\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m█▌    \u001b[0m \u001b[38;2;140;194;74m26%\u001b[0m \u001b[2m263.7K\u001b[0m \u001b[2m│\u001b[0m 💾 \u001b[92m99%\u001b[0m \u001b[2mwarm\u001b[0m \u001b[92m47m\u001b[0m\u001b[2m/1h\u001b[0m \u001b[2m│\u001b[0m 💰 \u001b[93m$6.02\u001b[0m \u001b[2m│\u001b[0m ⏳ \u001b[95m16m\u001b[0m"
+  ]
+ },
+ {
+  "name": "typical at width 72 (colour)",
+  "colour": true,
+  "width": 72,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mdotfiles\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[2madd\u001b[0m \u001b[97m1\u001b[0m \u001b[2mmod\u001b[0m \u001b[97m3\u001b[0m \u001b[2mdel\u001b[0m \u001b[97m2\u001b[0m \u001b[2m?\u001b[0m \u001b[97m4\u001b[0m \u001b[2m│\u001b[0m \u001b[92m+182\u001b[0m \u001b[91m-47\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m5%\u001b[0m \u001b[2m│\u001b[0m \u001b[2m7d\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m█▌    \u001b[0m \u001b[38;2;140;194;74m26%\u001b[0m \u001b[2m263.7K\u001b[0m \u001b[2m│\u001b[0m 💾 \u001b[92m99%\u001b[0m \u001b[2mwarm\u001b[0m \u001b[92m47m\u001b[0m\u001b[2m/1h\u001b[0m \u001b[2m│\u001b[0m 💰 \u001b[93m$6.02\u001b[0m \u001b[2m│\u001b[0m ⏳ \u001b[95m16m\u001b[0m"
+  ]
+ },
+ {
+  "name": "typical at width 70 (colour)",
+  "colour": true,
+  "width": 70,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mdotfiles\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[2madd\u001b[0m \u001b[97m1\u001b[0m \u001b[2mmod\u001b[0m \u001b[97m3\u001b[0m \u001b[2mdel\u001b[0m \u001b[97m2\u001b[0m \u001b[2m?\u001b[0m \u001b[97m4\u001b[0m \u001b[2m│\u001b[0m \u001b[92m+182\u001b[0m \u001b[91m-47\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m5%\u001b[0m \u001b[2m│\u001b[0m \u001b[2m7d\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m█▌    \u001b[0m \u001b[38;2;140;194;74m26%\u001b[0m \u001b[2m263.7K\u001b[0m \u001b[2m│\u001b[0m 💾 \u001b[92m99%\u001b[0m \u001b[2mwarm\u001b[0m \u001b[92m47m\u001b[0m\u001b[2m/1h\u001b[0m \u001b[2m│\u001b[0m 💰 \u001b[93m$6.02\u001b[0m \u001b[2m│\u001b[0m ⏳ \u001b[95m16m\u001b[0m"
+  ]
+ },
+ {
+  "name": "typical at width 68 (colour)",
+  "colour": true,
+  "width": 68,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mdotfiles\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[2madd\u001b[0m \u001b[97m1\u001b[0m \u001b[2mmod\u001b[0m \u001b[97m3\u001b[0m \u001b[2mdel\u001b[0m \u001b[97m2\u001b[0m \u001b[2m?\u001b[0m \u001b[97m4\u001b[0m \u001b[2m│\u001b[0m \u001b[92m+182\u001b[0m \u001b[91m-47\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m5%\u001b[0m \u001b[2m│\u001b[0m \u001b[2m7d\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m█▌    \u001b[0m \u001b[38;2;140;194;74m26%\u001b[0m \u001b[2m263.7K\u001b[0m \u001b[2m│\u001b[0m 💾 \u001b[92m99%\u001b[0m \u001b[2mwarm\u001b[0m \u001b[92m47m\u001b[0m\u001b[2m/1h\u001b[0m \u001b[2m│\u001b[0m 💰 \u001b[93m$6.02\u001b[0m \u001b[2m│\u001b[0m ⏳ \u001b[95m16m\u001b[0m"
+  ]
+ },
+ {
+  "name": "typical at width 66 (colour)",
+  "colour": true,
+  "width": 66,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mdotfiles\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[2madd\u001b[0m \u001b[97m1\u001b[0m \u001b[2mmod\u001b[0m \u001b[97m3\u001b[0m \u001b[2mdel\u001b[0m \u001b[97m2\u001b[0m \u001b[2m?\u001b[0m \u001b[97m4\u001b[0m \u001b[2m│\u001b[0m \u001b[92m+182\u001b[0m \u001b[91m-47\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m5%\u001b[0m \u001b[2m│\u001b[0m \u001b[2m7d\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m█▌    \u001b[0m \u001b[38;2;140;194;74m26%\u001b[0m \u001b[2m263.7K\u001b[0m \u001b[2m│\u001b[0m 💾 \u001b[92m99%\u001b[0m \u001b[2mwarm\u001b[0m \u001b[92m47m\u001b[0m\u001b[2m/1h\u001b[0m \u001b[2m│\u001b[0m 💰 \u001b[93m$6.02\u001b[0m \u001b[2m│\u001b[0m ⏳ \u001b[95m16m\u001b[0m"
+  ]
+ },
+ {
+  "name": "load line at width 63 (colour)",
+  "colour": true,
+  "width": 63,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/w/r"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 3
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mr\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[92m+182\u001b[0m \u001b[91m-47\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m█▌    \u001b[0m \u001b[38;2;140;194;74m26%\u001b[0m \u001b[2m│\u001b[0m 💾 \u001b[92m99%\u001b[0m \u001b[2mwarm\u001b[0m \u001b[92m47m\u001b[0m \u001b[91mmiss 3\u001b[0m \u001b[2m│\u001b[0m 💰 \u001b[93m$6.02\u001b[0m \u001b[2m│\u001b[0m ⏳ \u001b[95m16m\u001b[0m"
+  ]
+ },
+ {
+  "name": "load line at width 63 (plain)",
+  "colour": false,
+  "width": 63,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/w/r"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 3
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 r │ 🌿 main │ +182 -47",
+   "★  Opus 5 1M · high",
+   "📜 26% │ 💾 99% warm 47m miss 3 │ 💰 $6.02 │ ⏳ 16m"
+  ]
+ },
+ {
+  "name": "load line at width 72 (colour)",
+  "colour": true,
+  "width": 72,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/w/r"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 3
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mr\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[92m+182\u001b[0m \u001b[91m-47\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m█▌    \u001b[0m \u001b[38;2;140;194;74m26%\u001b[0m \u001b[2m│\u001b[0m 💾 \u001b[92m99%\u001b[0m \u001b[2mwarm\u001b[0m \u001b[92m47m\u001b[0m \u001b[91mmiss 3\u001b[0m \u001b[2m│\u001b[0m 💰 \u001b[93m$6.02\u001b[0m \u001b[2m│\u001b[0m ⏳ \u001b[95m16m\u001b[0m"
+  ]
+ },
+ {
+  "name": "load line at width 72 (plain)",
+  "colour": false,
+  "width": 72,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/w/r"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 3
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 r │ 🌿 main │ +182 -47",
+   "★  Opus 5 1M · high",
+   "📜 26% 263.7K │ 💾 99% warm 47m/1h miss 3 │ 💰 $6.02 │ ⏳ 16m"
+  ]
+ },
+ {
+  "name": "load line at width 73 (colour)",
+  "colour": true,
+  "width": 73,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/w/r"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 3
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mr\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m \u001b[2m│\u001b[0m \u001b[92m+182\u001b[0m \u001b[91m-47\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m",
+   "📜 \u001b[48;2;55;55;55;38;2;140;194;74m█▌    \u001b[0m \u001b[38;2;140;194;74m26%\u001b[0m \u001b[2m263.7K\u001b[0m \u001b[2m│\u001b[0m 💾 \u001b[92m99%\u001b[0m \u001b[2mwarm\u001b[0m \u001b[92m47m\u001b[0m\u001b[2m/1h\u001b[0m \u001b[91mmiss 3\u001b[0m \u001b[2m│\u001b[0m 💰 \u001b[93m$6.02\u001b[0m \u001b[2m│\u001b[0m ⏳ \u001b[95m16m\u001b[0m"
+  ]
+ },
+ {
+  "name": "load line at width 73 (plain)",
+  "colour": false,
+  "width": 73,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/w/r"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 3
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 r │ 🌿 main │ +182 -47",
+   "★  Opus 5 1M · high",
+   "📜 26% 263.7K │ 💾 99% warm 47m/1h miss 3 │ 💰 $6.02 │ ⏳ 16m"
+  ]
+ },
+ {
+  "name": "budget line at width 66 (colour)",
+  "colour": true,
+  "width": 66,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/w/r"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mr\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m5%\u001b[0m \u001b[2m│\u001b[0m \u001b[2m7d\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m"
+  ]
+ },
+ {
+  "name": "budget line at width 66 (plain)",
+  "colour": false,
+  "width": 66,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/w/r"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   }
+  },
+  "lines": [
+   "📁 r │ 🌿 main",
+   "★  Opus 5 1M · high │ 5h 5% 50m │ 7d 58% 3d10h"
+  ]
+ },
+ {
+  "name": "budget line at width 75 (colour)",
+  "colour": true,
+  "width": 75,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/w/r"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mr\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m5%\u001b[0m \u001b[2m│\u001b[0m \u001b[2m7d\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m"
+  ]
+ },
+ {
+  "name": "budget line at width 75 (plain)",
+  "colour": false,
+  "width": 75,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/w/r"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   }
+  },
+  "lines": [
+   "📁 r │ 🌿 main",
+   "★  Opus 5 1M · high │ 5h 5% 50m │ 7d 58% 3d10h"
+  ]
+ },
+ {
+  "name": "budget line at width 76 (colour)",
+  "colour": true,
+  "width": 76,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/w/r"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   }
+  },
+  "lines": [
+   "📁 \u001b[97mr\u001b[0m \u001b[2m│\u001b[0m 🌿 \u001b[92mmain\u001b[0m",
+   "\u001b[38;2;140;194;74m★\u001b[0m  \u001b[96m\u001b[1mOpus 5 1M \u001b[2m·\u001b[0m\u001b[96m\u001b[1m high\u001b[0m \u001b[2m│\u001b[0m \u001b[2m5h\u001b[0m \u001b[38;2;140;194;74;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m5%\u001b[0m \u001b[2m50m\u001b[0m \u001b[2m│\u001b[0m \u001b[2m7d\u001b[0m \u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;220;60;60;48;2;40;80;130m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[38;2;55;55;55;48;2;55;55;55m▀\u001b[0m \u001b[38;2;140;194;74m58%\u001b[0m \u001b[2m3d10h\u001b[0m"
+  ]
+ },
+ {
+  "name": "budget line at width 76 (plain)",
+  "colour": false,
+  "width": 76,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": null,
+  "input": {
+   "workspace": {
+    "project_dir": "/w/r"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   }
+  },
+  "lines": [
+   "📁 r │ 🌿 main",
+   "★  Opus 5 1M · high │ 5h 5% 50m │ 7d 58% 3d10h"
+  ]
+ },
+ {
+  "name": "typical cut at width -1 (plain)",
+  "colour": false,
+  "width": -1,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "",
+   "",
+   ""
+  ]
+ },
+ {
+  "name": "wide names cut at width -1 (plain)",
+  "colour": false,
+  "width": -1,
+  "now": 1764000000.25,
+  "branch": "機能/ブランチ",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/w/日本語のプロジェクト名です"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "",
+   "",
+   ""
+  ]
+ },
+ {
+  "name": "typical cut at width 0 (plain)",
+  "colour": false,
+  "width": 0,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "",
+   "",
+   ""
+  ]
+ },
+ {
+  "name": "wide names cut at width 0 (plain)",
+  "colour": false,
+  "width": 0,
+  "now": 1764000000.25,
+  "branch": "機能/ブランチ",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/w/日本語のプロジェクト名です"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "",
+   "",
+   ""
+  ]
+ },
+ {
+  "name": "typical cut at width 1 (plain)",
+  "colour": false,
+  "width": 1,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "",
+   "",
+   ""
+  ]
+ },
+ {
+  "name": "wide names cut at width 1 (plain)",
+  "colour": false,
+  "width": 1,
+  "now": 1764000000.25,
+  "branch": "機能/ブランチ",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/w/日本語のプロジェクト名です"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "",
+   "",
+   ""
+  ]
+ },
+ {
+  "name": "typical cut at width 2 (plain)",
+  "colour": false,
+  "width": 2,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "…",
+   "…",
+   "…"
+  ]
+ },
+ {
+  "name": "wide names cut at width 2 (plain)",
+  "colour": false,
+  "width": 2,
+  "now": 1764000000.25,
+  "branch": "機能/ブランチ",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/w/日本語のプロジェクト名です"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "…",
+   "…",
+   "…"
+  ]
+ },
+ {
+  "name": "typical cut at width 3 (plain)",
+  "colour": false,
+  "width": 3,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "…",
+   "…",
+   "…"
+  ]
+ },
+ {
+  "name": "wide names cut at width 3 (plain)",
+  "colour": false,
+  "width": 3,
+  "now": 1764000000.25,
+  "branch": "機能/ブランチ",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/w/日本語のプロジェクト名です"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "…",
+   "…",
+   "…"
+  ]
+ },
+ {
+  "name": "typical cut at width 5 (plain)",
+  "colour": false,
+  "width": 5,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 …",
+   "★ …",
+   "📜 …"
+  ]
+ },
+ {
+  "name": "wide names cut at width 5 (plain)",
+  "colour": false,
+  "width": 5,
+  "now": 1764000000.25,
+  "branch": "機能/ブランチ",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/w/日本語のプロジェクト名です"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 …",
+   "★ …",
+   "📜 …"
+  ]
+ },
+ {
+  "name": "typical cut at width 10 (plain)",
+  "colour": false,
+  "width": 10,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 dotfi…",
+   "★  Opus…",
+   "📜 26% …"
+  ]
+ },
+ {
+  "name": "wide names cut at width 10 (plain)",
+  "colour": false,
+  "width": 10,
+  "now": 1764000000.25,
+  "branch": "機能/ブランチ",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/w/日本語のプロジェクト名です"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 日本…",
+   "★  Opus…",
+   "📜 26% …"
+  ]
+ },
+ {
+  "name": "typical cut at width 20 (plain)",
+  "colour": false,
+  "width": 20,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 dotfiles │ 🌿 …",
+   "★  Opus 5 1M · h…",
+   "📜 26% │ 💾 99% w…"
+  ]
+ },
+ {
+  "name": "wide names cut at width 20 (plain)",
+  "colour": false,
+  "width": 20,
+  "now": 1764000000.25,
+  "branch": "機能/ブランチ",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/w/日本語のプロジェクト名です"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 日本語のプロジ…",
+   "★  Opus 5 1M · h…",
+   "📜 26% │ 💾 99% w…"
+  ]
+ },
+ {
+  "name": "typical cut at width 30 (plain)",
+  "colour": false,
+  "width": 30,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 dotfiles │ 🌿 main",
+   "★  Opus 5 1M · high │ 5h …",
+   "📜 26% │ 💾 99% warm 47m │…"
+  ]
+ },
+ {
+  "name": "wide names cut at width 30 (plain)",
+  "colour": false,
+  "width": 30,
+  "now": 1764000000.25,
+  "branch": "機能/ブランチ",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/w/日本語のプロジェクト名です"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 日本語のプロジェクト名で…",
+   "★  Opus 5 1M · high │ 5h …",
+   "📜 26% │ 💾 99% warm 47m │…"
+  ]
+ },
+ {
+  "name": "typical cut at width 45 (plain)",
+  "colour": false,
+  "width": 45,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 dotfiles │ 🌿 main │ +182 -47",
+   "★  Opus 5 1M · high │ 5h 5% │ 7d 58%",
+   "📜 26% │ 💾 99% warm 47m │ 💰 $6.02 │ ⏳…"
+  ]
+ },
+ {
+  "name": "wide names cut at width 45 (plain)",
+  "colour": false,
+  "width": 45,
+  "now": 1764000000.25,
+  "branch": "機能/ブランチ",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/w/日本語のプロジェクト名です"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 日本語のプロジェクト名です │ 🌿 機能/ブ…",
+   "★  Opus 5 1M · high │ 5h 5% │ 7d 58%",
+   "📜 26% │ 💾 99% warm 47m │ 💰 $6.02 │ ⏳…"
+  ]
+ },
+ {
+  "name": "typical cut at width 60 (plain)",
+  "colour": false,
+  "width": 60,
+  "now": 1764000000.25,
+  "branch": "main",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/home/user/dotfiles"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 dotfiles │ 🌿 main │ add 1 mod 3 del 2 ? 4 │ +182 -47",
+   "★  Opus 5 1M · high │ 5h 5% 50m │ 7d 58% 3d10h",
+   "📜 26% 263.7K │ 💾 99% warm 47m/1h │ 💰 $6.02 │ ⏳ 16m"
+  ]
+ },
+ {
+  "name": "wide names cut at width 60 (plain)",
+  "colour": false,
+  "width": 60,
+  "now": 1764000000.25,
+  "branch": "機能/ブランチ",
+  "file_counts": {
+   "add": 1,
+   "mod": 3,
+   "del": 2,
+   "new": 4
+  },
+  "input": {
+   "workspace": {
+    "project_dir": "/w/日本語のプロジェクト名です"
+   },
+   "cwd": "/home/user/dotfiles/ai",
+   "model": {
+    "display_name": "Opus 5 (1M context)"
+   },
+   "effort": {
+    "level": "high"
+   },
+   "rate_limits": {
+    "five_hour": {
+     "used_percentage": 5,
+     "resets_at": 1764003000.25
+    },
+    "seven_day": {
+     "used_percentage": 58,
+     "resets_at": 1764296352.25
+    }
+   },
+   "context_window": {
+    "used_percentage": 26,
+    "total_input_tokens": 263700
+   },
+   "prompt_cache": {
+    "caching_observed": true,
+    "hit_ratio": 0.99,
+    "warm": true,
+    "ttl": "1h",
+    "expires_at": 1764002820.25,
+    "misses": 0
+   },
+   "cost": {
+    "total_cost_usd": 6.02,
+    "total_duration_ms": 960000,
+    "total_lines_added": 182,
+    "total_lines_removed": 47
+   }
+  },
+  "lines": [
+   "📁 日本語のプロジェクト名です │ 🌿 機能/ブランチ",
+   "★  Opus 5 1M · high │ 5h 5% 50m │ 7d 58% 3d10h",
+   "📜 26% 263.7K │ 💾 99% warm 47m/1h │ 💰 $6.02 │ ⏳ 16m"
+  ]
+ }
+]

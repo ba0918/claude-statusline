@@ -1,0 +1,20 @@
+# Changelog
+
+What a user of `claude-statusline` can notice, one section per release, newest first. Versions
+follow [Semantic Versioning](https://semver.org/).
+
+## Unreleased
+
+- The `claude-statusline` command: set as Claude Code's `statusLine` command, it reads the
+  session state on standard input and prints the place line (project, branch, worktree, file
+  counts, lines changed, pull request), the budget line (model, effort, five-hour and seven-day
+  rate limits) and the load line (context window, prompt cache, cost, elapsed time). It keeps the
+  look of the Python script it replaces, and changes it in these places:
+  - the pull request's number and review state on the place line;
+  - the causes of the last cache miss after the miss count;
+  - a warning row naming any field of the wrong type, where the script printed nothing at all;
+  - a line cut to the width keeps its colours and ends with `…`;
+  - counts print as integers (`2`, not `2.0`);
+  - an argument other than `--version` and `--help` is refused with exit status 2.
+- Markers for the claude-mods mod, invisible without it: the cache expiry, the slot for the
+  Fable allowance at the end of the budget line, and the start of the warning row.
