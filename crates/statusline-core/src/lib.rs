@@ -4,5 +4,6 @@
 
 mod eaw_table;
 mod format;
+mod meter;
 mod style;
 pub mod text;
