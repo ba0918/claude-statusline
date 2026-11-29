@@ -64,8 +64,19 @@ The repository is licensed under MIT or Apache-2.0, at the user's option. The te
 `LICENSE-MIT` and `LICENSE-APACHE` at the root, and `Cargo.toml` says
 `license = "MIT OR Apache-2.0"`.
 
-Success: both files exist at the root and every package in the workspace inherits that licence.
-Counter-example: a crate in the workspace with no licence field.
+Work of others that the repository contains or derives from keeps its copyright and permission
+notice in `THIRD_PARTY_NOTICES.md` at the root: one section per source, naming the source, the
+files in this repository that come from it, and the notice's text as its owner publishes it. The
+width table `crates/statusline-core/src/eaw_table.rs` comes from the Unicode Character Database
+(`EastAsianWidth.txt`), under the Unicode License V3 published at
+<https://www.unicode.org/license.txt>; the generated file names `THIRD_PARTY_NOTICES.md` in its
+header.
+
+Success: both files exist at the root and every package in the workspace inherits that licence;
+`THIRD_PARTY_NOTICES.md` has a section for the Unicode Character Database whose notice text
+equals <https://www.unicode.org/license.txt>, checked by a person comparing the two.
+Counter-example: a crate in the workspace with no licence field, or a release that carries the
+width table with no Unicode notice beside it.
 
 ## Releases
 
@@ -89,8 +100,8 @@ backend (`"github:ba0918/claude-statusline"`), which downloads a release's archi
   it releases when the manifest's version has a dated changelog heading and a comparison link and
   the tag `v<version>` does not exist yet; any other push releases nothing. Releasing builds the
   binary for `x86_64-unknown-linux-musl`, checks that its `--version` prints the manifest's
-  version, packs it at the root of `claude-statusline-v<version>-x86_64-unknown-linux-musl.tar.gz`
-  with a `.sha256` file beside it, creates the tag and the release with the changelog section as
+  version, packs it and `THIRD_PARTY_NOTICES.md` at the root of
+  `claude-statusline-v<version>-x86_64-unknown-linux-musl.tar.gz` with a `.sha256` file beside it, creates the tag and the release with the changelog section as
   its notes, and reads back that the release carries both files.
 - The first release also carries the `README.md` pair of [Document languages](#document-languages).
 - A pushed tag is never moved or reused. A mistake in a release is fixed by a new release.
