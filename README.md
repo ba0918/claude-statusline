@@ -20,7 +20,7 @@ standard input, and it prints three lines under the prompt:
   misses and their causes), the cost and the elapsed time.
 
 A field that is absent leaves its segment out. A field of the wrong type is left out too, and
-named on a fourth line starting with `❗`. When the width is short, detail is dropped first, and
+named on a last line starting with `❗`. When the width is short, detail is dropped first, and
 a line that still does not fit is cut with `…`.
 
 ## Installing
