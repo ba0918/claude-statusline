@@ -1,8 +1,32 @@
-//! The session state Claude Code hands over, read field by field with its type checked.
+//! Session state, read field by field with its type checked.
+
+mod agy;
 
 use serde_json::{Map, Number, Value};
 
 use crate::format;
+pub(crate) use agy::{Quota, Remaining};
+
+/// The program providing the session state on standard input.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+#[non_exhaustive]
+pub enum Provider {
+    Claude,
+    Agy,
+}
+
+impl Provider {
+    /// Reads this provider's input; anything but a JSON object is [`NoData`].
+    pub fn parse(self, bytes: &[u8]) -> Result<Input, NoData> {
+        let root: Value = serde_json::from_slice(bytes).map_err(|_| NoData)?;
+        let root = root.as_object().ok_or(NoData)?;
+        let reader = Reader::default();
+        Ok(match self {
+            Self::Claude => reader.read_claude(root),
+            Self::Agy => agy::read(reader, root),
+        })
+    }
+}
 
 /// The input was not a JSON object: empty, not JSON, or another kind of value.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -101,7 +125,8 @@ pub struct Input {
     pub(crate) pr_number: Option<Integer>,
     pub(crate) pr_review_state: Option<String>,
     /// The paths of the fields that had the wrong type, in the order of the input table.
-    pub(crate) wrong: Vec<&'static str>,
+    pub(crate) wrong: Vec<String>,
+    pub(crate) agy: Option<agy::Details>,
 }
 
 impl Input {
@@ -113,23 +138,26 @@ impl Input {
             .map(String::as_str)
             .find(|s| !s.is_empty())
     }
+
+    /// The terminal width reported by the host, before the one-column margin.
+    pub fn terminal_columns(&self) -> Option<i64> {
+        self.agy.as_ref()?.terminal_columns
+    }
 }
 
-/// Reads the input; anything but a JSON object is [`NoData`].
+/// Reads Claude Code input; anything but a JSON object is [`NoData`].
 pub fn parse(bytes: &[u8]) -> Result<Input, NoData> {
-    let root: Value = serde_json::from_slice(bytes).map_err(|_| NoData)?;
-    let root = root.as_object().ok_or(NoData)?;
-    Ok(Reader::default().read(root))
+    Provider::Claude.parse(bytes)
 }
 
 /// Reads fields in the order of the input table, so the wrong paths come out in it.
 #[derive(Default)]
 struct Reader {
-    wrong: Vec<&'static str>,
+    wrong: Vec<String>,
 }
 
 impl Reader {
-    fn read(mut self, root: &Map<String, Value>) -> Input {
+    fn read_claude(mut self, root: &Map<String, Value>) -> Input {
         let root = Some(root);
         let workspace = self.object(root, "workspace");
         let project_dir = self.string(workspace, "workspace.project_dir");
@@ -202,6 +230,7 @@ impl Reader {
             pr_number,
             pr_review_state,
             wrong: self.wrong,
+            agy: None,
         }
     }
 
@@ -217,7 +246,7 @@ impl Reader {
         let value = parent?.get(key).filter(|v| !v.is_null())?;
         let taken = accept(value);
         if taken.is_none() {
-            self.wrong.push(path);
+            self.wrong.push(path.to_owned());
         }
         taken
     }

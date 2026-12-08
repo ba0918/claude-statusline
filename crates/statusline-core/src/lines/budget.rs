@@ -2,7 +2,7 @@
 
 use super::{Detail, Probe, first_that_fits, join};
 use crate::format::{percentage, time_to};
-use crate::input::{Input, RateWindow};
+use crate::input::{Input, Quota, RateWindow, Remaining};
 use crate::marker::SLOT_FABLE;
 use crate::meter::{elapsed, rate_meter};
 use crate::style::{Code, Gauge, OK, Style, level};
@@ -19,6 +19,10 @@ pub(crate) fn budget(input: &Input, probe: &Probe, style: Style) -> String {
 
 fn line(input: &Input, now: f64, style: Style, detail: Detail) -> String {
     let mut segments = vec![head(input, style)];
+    if let Some(agy) = &input.agy {
+        segments.extend(agy.quotas.iter().map(|q| quota_segment(q, style, detail)));
+        return join(style, &segments);
+    }
     let windows = [
         (&input.five_hour, "5h", 18_000.0),
         (&input.seven_day, "7d", 604_800.0),
@@ -29,6 +33,23 @@ fn line(input: &Input, now: f64, style: Style, detail: Detail) -> String {
             .filter_map(|(w, label, secs)| window(w, label, secs, now, style, detail)),
     );
     format!("{}{SLOT_FABLE}", join(style, &segments))
+}
+
+fn quota_segment(quota: &Quota, style: Style, detail: Detail) -> String {
+    let label = style.text(Code::Dim, &quota.label);
+    let remaining = match quota.remaining {
+        Remaining::Fraction(fraction) => style.paint(
+            level((1.0 - fraction) * 100.0, Gauge::Rate).code(),
+            &percentage(fraction * 100.0),
+        ),
+        Remaining::Amount(amount) => style.text(Code::White, &amount.to_string()),
+    };
+    let mut out = format!("{label} {remaining} {}", style.text(Code::Dim, "left"));
+    if let (Detail::Full, Some(seconds)) = (detail, quota.reset_in_seconds) {
+        out.push(' ');
+        out.push_str(&style.text(Code::Dim, &time_to(seconds, 0.0)));
+    }
+    out
 }
 
 fn head(input: &Input, style: Style) -> String {

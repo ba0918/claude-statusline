@@ -26,7 +26,7 @@ pub(crate) fn colour() -> Colour {
 }
 
 /// Everything the lines need besides the input, with git asked about `root`.
-pub(crate) fn probe(root: Option<&str>) -> Probe {
+pub(crate) fn probe(root: Option<&str>, reported_columns: Option<i64>) -> Probe {
     // Both git commands start before either is waited on, so they run side by side.
     let branch = root.and_then(|r| {
         let mut cmd = Command::new("git");
@@ -46,7 +46,7 @@ pub(crate) fn probe(root: Option<&str>) -> Probe {
             .args(["status", "--porcelain=v1", "-z"]);
         Running::start(&mut cmd)
     });
-    let width = terminal_width();
+    let width = terminal_width(reported_columns);
     let now = SystemTime::now()
         .duration_since(UNIX_EPOCH)
         .map_or(0.0, |d| d.as_secs_f64());
@@ -65,14 +65,16 @@ pub(crate) fn probe(root: Option<&str>) -> Probe {
     }
 }
 
-/// `COLUMNS`, else tmux's pane width, else the terminal on standard output.
-fn terminal_width() -> i64 {
+fn terminal_width(reported_columns: Option<i64>) -> i64 {
     if let Some(w) = std::env::var("COLUMNS")
         .ok()
         .as_deref()
         .and_then(width::from_columns)
     {
         return w;
+    }
+    if let Some(columns) = reported_columns {
+        return columns - 1;
     }
     if std::env::var_os("TMUX").is_some()
         && let Some(w) = tmux_width()

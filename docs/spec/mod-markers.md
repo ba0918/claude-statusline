@@ -1,10 +1,11 @@
 # Mod markers
 
-The command's output carries markers for a Claude Code mod kept in the `claude-mods`
+The command's Claude Code output carries markers for a mod kept in the `claude-mods`
 repository. The mod redraws the cache countdown every second, inserts the Fable allowance, and
 adds its own warnings, which a command run once per update cannot do without starting a process
 every second. The mod's own behaviour is specified in `claude-mods`; this document is the
 command's side of the agreement, and the mod's specification links here for the marker format.
+Antigravity CLI output does not carry these markers.
 
 ## Form
 

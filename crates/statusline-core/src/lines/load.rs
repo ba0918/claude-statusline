@@ -41,7 +41,11 @@ fn segments(input: &Input, now: f64, style: Style, detail: Detail) -> Vec<String
         out.push(seg);
     }
     if let Some(usd) = input.cost_usd {
-        out.push(format!("💰 {}", style.text(Code::Yellow, &cost(usd))));
+        let mut price = cost(usd);
+        if input.agy.is_some() {
+            price.insert(0, '≈');
+        }
+        out.push(format!("💰 {}", style.text(Code::Yellow, &price)));
     }
     if let Some(ms) = input.duration_ms {
         out.push(format!("⏳ {}", style.text(Code::Magenta, &duration(ms))));

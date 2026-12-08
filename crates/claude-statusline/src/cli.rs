@@ -1,30 +1,35 @@
-//! The command line: no argument, `--version` or `--help`, and nothing else.
-
 use std::ffi::OsString;
+
+use statusline_core::input::Provider;
 
 /// What the arguments ask for.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub(crate) enum Command {
-    Run,
+    Run(Provider),
     Version,
     Help,
     UsageError,
 }
 
 pub(crate) const USAGE: &str = "\
-usage: claude-statusline [--version | --help]
+usage: claude-statusline [--provider claude|agy | --version | --help]
 
-Reads the Claude Code session state as JSON on standard input and prints the
-status line. Set it as the statusLine command in Claude Code's settings.
+Reads session state as JSON on standard input and prints the status line.
 
-  --version  print the version
-  --help     print this message
+  --provider claude  read Claude Code session state (default)
+  --provider agy     read Antigravity CLI session state
+  --version          print the version
+  --help             print this message
 ";
 
 /// The arguments after the program name.
 pub(crate) fn parse(args: &[OsString]) -> Command {
     match args {
-        [] => Command::Run,
+        [] => Command::Run(Provider::Claude),
+        [flag, value] if flag == "--provider" && value == "claude" => {
+            Command::Run(Provider::Claude)
+        }
+        [flag, value] if flag == "--provider" && value == "agy" => Command::Run(Provider::Agy),
         [only] if only == "--version" => Command::Version,
         [only] if only == "--help" => Command::Help,
         _ => Command::UsageError,
@@ -41,8 +46,8 @@ mod tests {
     }
 
     #[test]
-    fn no_argument_runs() {
-        assert_eq!(parse_args(&[]), Command::Run);
+    fn no_argument_uses_claude() {
+        assert_eq!(parse_args(&[]), Command::Run(Provider::Claude));
     }
 
     #[test]

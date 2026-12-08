@@ -2,8 +2,8 @@
 
 [English](README.md) | 日本語
 
-Claude Code の status line 用のコマンドです。Claude Code がセッションの状態を JSON で標準入力に
-渡し、このコマンドがプロンプトの下に 3 行を出力します。
+Claude Code と Antigravity CLI (`agy`) の status line 用のコマンドです。セッションの状態を JSON で
+標準入力から読み取り、プロンプトの下に表示します。Claude Code での表示例です。
 
 ```
 📁 dotfiles │ 🌿 main │ mod 3 │ +182 -47 │ #42 ✓
@@ -31,7 +31,9 @@ Claude Code の status line 用のコマンドです。Claude Code がセッシ�
 mise use -g github:ba0918/claude-statusline
 ```
 
-続けて、`~/.claude/settings.json` で status line のコマンドに指定します。
+### Claude Code
+
+`~/.claude/settings.json` で status line のコマンドに指定します。
 
 ```json
 {
@@ -42,16 +44,32 @@ mise use -g github:ba0918/claude-statusline
 }
 ```
 
+### Antigravity CLI (`agy`)
+
+[`~/.gemini/antigravity-cli/settings.json`](https://antigravity.google/docs/cli/statusline/) に次の設定を追加します。
+
+```json
+{
+  "statusLine": {
+    "type": "command",
+    "command": "claude-statusline --provider agy"
+  }
+}
+```
+
+agy では、プロジェクトと git の状態、モデルと推論レベル、コンテキスト使用量、利用枠の残量、推定費用を、
+情報がある場合に表示します。Claude Code 固有のキャッシュ情報や claude-mods 向けのマーカーは出力しません。
+
 ## 設定
 
 | 環境変数 | 効果 |
 |---|---|
 | `NO_COLOR`、`STATUSLINE_NO_COLOR` | 空でなければ、色とメーターを表示しません。 |
-| `COLUMNS` | 端末の幅です。行はこれより 1 桁少ない幅に収めます。未設定のときは tmux のペインの幅、または端末の幅を使います。 |
+| `COLUMNS` | 端末の幅を上書きします。行はその幅より 1 桁少ない幅に収めます。未設定のときは、agy が渡す幅 (agy モードの場合)、tmux のペインの幅、端末の幅の順に使います。 |
 
 ## claude-mods の mod
 
-出力には、[claude-mods](https://github.com/ba0918/claude-mods) リポジトリの mod 向けのマーカーが
+Claude Code 向けの出力には、[claude-mods](https://github.com/ba0918/claude-mods) リポジトリの mod 向けのマーカーが
 含まれます。この mod はキャッシュの期限を毎秒カウントダウンし、Fable の利用枠を追加します。
 mod がなければ、マーカーは何も表示しません。
 

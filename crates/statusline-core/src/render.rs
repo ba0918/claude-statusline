@@ -20,13 +20,13 @@ pub fn render(input: &Input, probe: &Probe, colour: Colour) -> Vec<String> {
         .collect()
 }
 
-/// The paths of the wrongly typed fields, after the warning-row marker.
 fn warning_row(input: &Input, style: Style) -> Option<String> {
     if input.wrong.is_empty() {
         return None;
     }
     let text = format!("❗ {}", input.wrong.join(" "));
-    Some(format!("{ROW_WARN}{}", style.text(Code::Yellow, &text)))
+    let marker = if input.agy.is_none() { ROW_WARN } else { "" };
+    Some(format!("{marker}{}", style.text(Code::Yellow, &text)))
 }
 
 #[cfg(test)]
@@ -98,6 +98,29 @@ mod tests {
     fn an_uncut_budget_line_ends_with_the_slot_marker() {
         let out = lines(r#"{"model": {"display_name": "Opus"}}"#, 200, Colour::On);
         assert!(out[1].ends_with(marker::SLOT_FABLE));
+    }
+
+    #[test]
+    fn agy_sheds_the_reset_countdown_before_cutting_the_quota() {
+        let input = crate::input::Provider::Agy
+            .parse(
+                br#"{"model":{"display_name":"Gemini"},
+                    "quota":{"weekly":{"remaining_fraction":0,"reset_in_seconds":7260}}}"#,
+            )
+            .expect("an object");
+        let short = "★  Gemini │ weekly 0% left";
+        let mut probe = Probe {
+            width: 200,
+            now: 100_000.0,
+            branch: None,
+            file_counts: None,
+        };
+        assert_eq!(
+            render(&input, &probe, Colour::Off)[1],
+            format!("{short} 2h01m")
+        );
+        probe.width = i64::try_from(crate::text::display_width(short)).expect("small");
+        assert_eq!(render(&input, &probe, Colour::Off)[1], short);
     }
 
     #[test]

@@ -5,6 +5,10 @@ follow [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+- `claude-statusline --provider agy` can now be used as Antigravity CLI's status line command.
+  It shows the model and reasoning effort, context usage, remaining quota and estimated cost
+  when reported by agy. No changes are needed to existing Claude Code settings.
+
 ## [0.1.1] - 2026-11-30
 
 - The release archive carries `THIRD_PARTY_NOTICES.md` beside the binary: the Unicode License V3

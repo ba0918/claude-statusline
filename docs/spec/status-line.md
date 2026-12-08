@@ -1,8 +1,8 @@
 # Status line
 
-`claude-statusline` is the command Claude Code runs as its `statusLine` command. Claude Code
-hands it the session state as JSON on standard input, and prints whatever it writes to standard
-output under the prompt. This specification states what the command reads and prints.
+`claude-statusline` is a `statusLine` command for Claude Code and Antigravity CLI (`agy`). The
+host hands it the session state as JSON on standard input, and prints its standard output under
+the prompt. This specification states what the command reads and prints.
 
 How the text is drawn (formats, meters, colours, widths, truncation) is in
 [Status line rendering](status-line-rendering.md). The markers the command embeds for a Claude
@@ -14,13 +14,14 @@ command must reproduce is written in these specifications.
 
 ## Invocation
 
-- With no arguments, the command reads standard input to its end, prints the lines below, and
-  exits with status 0.
+- With no arguments or `--provider claude`, the command reads Claude Code input to its end and
+  prints its lines. `--provider agy` selects Antigravity CLI input instead. Both exit with status
+  0 on successful output, including when there is no input data.
 - `claude-statusline --version` prints `claude-statusline <version>` and a newline, the version
   being the one in `Cargo.toml`, and exits with status 0.
 - `claude-statusline --help` prints a usage message to standard output and exits with status 0.
-- Any other argument, or any argument after `--version` or `--help`, prints the usage message to
-  standard error and exits with status 2.
+- Any other argument combination, including an unknown or missing provider, prints the usage
+  message to standard error and exits with status 2.
 
 Success: `claude-statusline --version` prints the manifest's version; `claude-statusline --bogus`
 exits 2 with nothing on standard output.
@@ -35,7 +36,9 @@ Counter-example: an unknown argument that is ignored and the status line printed
 - A field that is present with a type other than the one listed is treated as absent, and its
   path is reported on the [warning row](#warning-row). An object along the path with the wrong
   type (for example `"cost": "x"`) reports that object's path, and the fields under it are absent.
-- Fields not listed are ignored.
+- Fields not listed for the selected provider are ignored.
+
+### Claude Code
 
 | Path | Type |
 |---|---|
@@ -92,6 +95,38 @@ row naming `cost.total_cost_usd`; `{"worktree": {}}` prints no `🌲` segment; `
 Counter-example: `{"cost": null}` ending the program with an error and an empty standard output,
 which leaves Claude Code's status line blank.
 
+### Antigravity CLI
+
+The input follows the [Antigravity CLI status line protocol](https://antigravity.google/docs/cli/statusline/).
+Fields are read in the order below, with the same treatment of missing, null, and wrongly
+typed fields as for Claude Code. Within `quota`, bucket IDs are visited in lexicographic order.
+
+| Path | Type |
+|---|---|
+| `workspace` | object |
+| `workspace.project_dir` | string |
+| `cwd` | string |
+| `model` | object |
+| `model.display_name` | string |
+| `model.id` | string |
+| `model.effort` | string |
+| `context_window` | object |
+| `context_window.used_percentage` | number |
+| `context_window.total_input_tokens` | number |
+| `terminal_width` | positive integer |
+| `quota` | object |
+| `quota.<bucket>` | object |
+| `quota.<bucket>.remaining_fraction` | number from 0 to 1 |
+| `quota.<bucket>.remaining_amount` | nonnegative number |
+| `quota.<bucket>.reset_in_seconds` | number (relative seconds) |
+| `quota.<bucket>.disabled` | boolean |
+| `cost` | object |
+| `cost.total_usd` | number (estimated USD) |
+
+Values outside the listed ranges are reported like wrong types. Control characters in a bucket
+ID are replaced by `�` in both the budget and warning rows. The command does not read the
+transcript, infer cache state, or query agy for additional values.
+
 ## What the command looks at
 
 The command reads nothing over the network and no credentials.
@@ -99,7 +134,8 @@ The command reads nothing over the network and no credentials.
 - **Project root**: `workspace.project_dir` when present and not empty, else `cwd` when present
   and not empty, else none.
 - **Width**: `COLUMNS` minus one when `COLUMNS` is set and is a decimal integer, optionally
-  signed and surrounded by whitespace. Otherwise, when `TMUX` is set, the output of
+  signed and surrounded by whitespace. Otherwise, in agy mode, a valid `terminal_width` minus
+  one. Otherwise, when `TMUX` is set, the output of
   `tmux display-message -p '#{pane_width}'` (with `-t "$TMUX_PANE"` when `TMUX_PANE` is not
   empty), given one second, minus one, when tmux exits 0 and its trimmed output is digits only.
   Otherwise the columns of the terminal on standard output minus one, and 79 when standard output
@@ -171,6 +207,8 @@ Counter-example: a rename's source path counted as a second record.
 
 ### Budget line
 
+For Claude Code:
+
 1. The head. The model label is `model.display_name` with ` (1M context)` replaced by ` 1M`, or
    `?` when absent. With `effort.level` present (not empty) the head is, byte for byte,
    `ESC[38;2;140;194;74m★ESC[0m`, two spaces, `ESC[96mESC[1m`, the label, a space, `ESC[2m·ESC[0m`,
@@ -191,6 +229,18 @@ Success: a payload without `rate_limits` prints the head and then, with nothing 
 marker.
 Counter-example: a `5h 0%` segment printed for an account whose payload has no `five_hour`.
 
+For Antigravity CLI, the same head uses `model.display_name` when non-empty, otherwise
+`model.id`, and the effort comes from `model.effort`. When the name ends in ` (level)` matching
+the non-empty effort (ignoring ASCII case), that suffix is removed so the level is not printed
+twice. For each enabled, nonempty quota bucket ID with a remaining value, the head is followed
+by a segment `<bucket> <remaining> left`: a percentage from `remaining_fraction` (coloured
+by the used percentage) or, if absent, the count from `remaining_amount`. The detailed
+rendering follows each count or percentage with the countdown from `reset_in_seconds` when
+present; the shorter rendering omits these countdowns. There is no pace meter or Fable slot.
+
+Success: a quota bucket `gemini-weekly` with `remaining_fraction` 0.75 and `reset_in_seconds`
+2700 shows `gemini-weekly 75% left 45m` when it fits, without a marker.
+
 ### Load line
 
 1. Context: when `context_window.used_percentage` is present, `📜`; a space and the
@@ -210,7 +260,8 @@ Counter-example: a `5h 0%` segment printed for an account whose payload has no `
      when `last_miss_cause.causes` is not empty, a space and, in dim, the causes in parentheses,
      joined by `, `, each shortened: `tools_changed` to `tools`, `system_prompt_changed` to
      `system`, `ttl_expired_5m` to `ttl`, `likely_server_side` to `server`, any other as it is.
-3. Cost: when `cost.total_cost_usd` is present, `💰`, a space and the cost in yellow.
+3. Cost: when `cost.total_cost_usd` (Claude Code) or `cost.total_usd` (agy) is present, `💰`, a
+   space and the cost in yellow. agy's estimated cost is prefixed with `≈`.
 4. Elapsed: when `cost.total_duration_ms` is present, `⏳`, a space and the duration in magenta.
 
 Renderings: detailed; without the detail. The line is left out when it has no segment, as before
@@ -223,10 +274,11 @@ Counter-example: `💾 0%` printed for a provider that never reported cache toke
 
 ### Warning row
 
-Only when at least one field had the wrong type: a last line, after the others, made of the
-warning-row marker of [Mod markers](mod-markers.md#warning-row), then in yellow `❗`, a space and
-the paths of the fields, in the order of the [input table](#reading-the-input), joined by a space.
-When the width empties this line, the marker is still printed.
+Only when at least one field was invalid: a last line, after the others, with `❗`, a space and
+the paths of the fields, all in yellow. The paths are listed in the selected provider's input
+table order and joined by spaces. Claude Code output starts this line with the
+[warning-row marker](mod-markers.md#warning-row), which survives even when the line's visible
+text does not fit. agy output has no marker.
 
 Success: with no wrongly typed field the output has at most three lines; with
 `{"cost": {"total_cost_usd": 1}, "pr": {"number": "42"}}` it has four lines and the visible text
@@ -269,7 +321,7 @@ implementation rounded half away from zero.
 - Logging inputs that failed the type check to a file.
 - A fallback to the Python script when the command is not installed.
 - The session name, the context window's size and the other payload fields not in the input
-  table.
+  tables, including agy's absolute quota `reset_time`.
 
 ## Delegated
 

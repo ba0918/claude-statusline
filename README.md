@@ -2,8 +2,8 @@
 
 English | [日本語](README.ja.md)
 
-The status line command for Claude Code. Claude Code hands it the session state as JSON on
-standard input, and it prints three lines under the prompt:
+The status line command for Claude Code and Antigravity CLI (`agy`). It reads session state as
+JSON on standard input and prints lines under the prompt. For example, in Claude Code:
 
 ```
 📁 dotfiles │ 🌿 main │ mod 3 │ +182 -47 │ #42 ✓
@@ -33,7 +33,9 @@ your `PATH`, or install it with mise:
 mise use -g github:ba0918/claude-statusline
 ```
 
-Then set it as the status line command in `~/.claude/settings.json`:
+### Claude Code
+
+Set it as the status line command in `~/.claude/settings.json`:
 
 ```json
 {
@@ -44,16 +46,33 @@ Then set it as the status line command in `~/.claude/settings.json`:
 }
 ```
 
+### Antigravity CLI (`agy`)
+
+Set the command in [`~/.gemini/antigravity-cli/settings.json`](https://antigravity.google/docs/cli/statusline/):
+
+```json
+{
+  "statusLine": {
+    "type": "command",
+    "command": "claude-statusline --provider agy"
+  }
+}
+```
+
+The agy status line shows the project and git state, model and reasoning effort, context usage,
+remaining quota, and estimated cost when available. It does not include Claude-specific cache
+details or claude-mods markers.
+
 ## Settings
 
 | Variable | Effect |
 |---|---|
 | `NO_COLOR`, `STATUSLINE_NO_COLOR` | Not empty: no colours and no meters. |
-| `COLUMNS` | The terminal width; the lines are fitted to one column less. Otherwise tmux's pane width, or the terminal's. |
+| `COLUMNS` | Override the terminal width; lines are fitted to one column less. Otherwise use agy's reported width (in agy mode), tmux's pane width, or the terminal's. |
 
 ## The claude-mods mod
 
-The output carries markers for a mod in the
+Claude Code output carries markers for a mod in the
 [claude-mods](https://github.com/ba0918/claude-mods) repository, which counts the cache
 expiry down every second and adds the Fable allowance. Without the mod, the markers show
 nothing.

@@ -1,4 +1,4 @@
-//! The command as Claude Code runs it: JSON on standard input, lines on standard output.
+//! The command as its host runs it: JSON on standard input, lines on standard output.
 
 use std::io::Write;
 use std::path::Path;
@@ -74,6 +74,105 @@ fn an_unknown_argument_exits_2_with_nothing_on_stdout() {
     assert!(out.stdout.is_empty());
     let help = command().arg("--help").output().expect("runs");
     assert_eq!(out.stderr, help.stdout);
+}
+
+#[test]
+fn unsupported_or_incomplete_provider_options_are_usage_errors() {
+    for args in [
+        &["--provider"][..],
+        &["--provider", "other"],
+        &["--provider", "agy", "--version"],
+    ] {
+        let out = command().args(args).output().expect("runs");
+        assert_eq!(out.status.code(), Some(2), "{args:?}");
+        assert!(out.stdout.is_empty());
+        assert!(String::from_utf8_lossy(&out.stderr).contains("--provider"));
+    }
+}
+
+#[test]
+fn agy_prints_its_session_data_without_claude_markers() {
+    let repo = repository();
+    std::fs::write(repo.path().join("new.txt"), "new\n").expect("write");
+    let input = serde_json::json!({
+        "product": "antigravity",
+        "workspace": {"project_dir": repo.path()},
+        "model": {"display_name": "Gemini 4 Argon (Medium)", "effort": "medium"},
+        "quota": {
+            "gemini-weekly": {"remaining_fraction": 0.75, "reset_in_seconds": 2700},
+            "credits": {"remaining_amount": 17},
+            "disabled-bucket": {"disabled": true, "remaining_fraction": 0.5}
+        },
+        "context_window": {"used_percentage": 26, "total_input_tokens": 42000},
+        "cost": {"total_usd": 0.42},
+        "terminal_width": 120
+    });
+    let mut cmd = command();
+    cmd.args(["--provider", "agy"]).env("NO_COLOR", "1");
+    let out = run_with(cmd, input.to_string().as_bytes());
+    assert_eq!(out.status.code(), Some(0));
+    assert!(out.stderr.is_empty());
+    let text = stdout(&out);
+    let lines: Vec<_> = text.lines().collect();
+    assert_eq!(lines.len(), 3, "{text:?}");
+    assert!(lines[0].ends_with("🌿 trunk │ ? 1"), "{text:?}");
+    assert_eq!(
+        lines[1],
+        "★  Gemini 4 Argon · medium │ credits 17 left │ gemini-weekly 75% left 45m"
+    );
+    assert_eq!(lines[2], "📜 26% 42.0K │ 💰 ≈$0.42");
+}
+
+#[test]
+fn agy_prefers_columns_then_its_live_terminal_width() {
+    let input = serde_json::json!({
+        "model": {"display_name": "m".repeat(200)},
+        "terminal_width": 28
+    })
+    .to_string();
+    for (columns, width) in [(None, 27), (Some("41"), 40)] {
+        let mut cmd = command();
+        cmd.args(["--provider", "agy"]).env("NO_COLOR", "1");
+        if let Some(columns) = columns {
+            cmd.env("COLUMNS", columns);
+        }
+        let out = run_with(cmd, input.as_bytes());
+        assert_eq!(out.status.code(), Some(0));
+        let actual = stdout(&out)
+            .lines()
+            .map(statusline_core::text::display_width)
+            .max();
+        assert_eq!(actual, Some(width));
+    }
+}
+
+#[test]
+fn agy_warns_with_its_own_field_paths_and_no_claude_marker() {
+    let mut cmd = command();
+    cmd.args(["--provider", "agy"]).env("NO_COLOR", "1");
+    let out = run_with(
+        cmd,
+        br#"{"model":{"id":"Gemini","display_name":null,"effort":false},
+              "quota":{"gemini-weekly":{"remaining_fraction":"75%"}},
+              "cost":{"total_usd":"0.42"}}"#,
+    );
+    assert_eq!(out.status.code(), Some(0));
+    assert_eq!(
+        stdout(&out),
+        "\n★  Gemini\n❗ model.effort quota.gemini-weekly.remaining_fraction cost.total_usd\n"
+    );
+}
+
+#[test]
+fn explicit_claude_matches_the_default_and_ignores_agy_fields() {
+    let input = r#"{"model":{"display_name":"Opus","effort":"medium"},
+                    "effort":{"level":"high"},"terminal_width":5}"#;
+    let mut cmd = command();
+    cmd.args(["--provider", "claude"]);
+    let out = run_with(cmd, input.as_bytes());
+    assert_eq!(out.status.code(), Some(0));
+    assert_eq!(out.stdout, run(input).stdout);
+    assert!(stdout(&out).contains("high"));
 }
 
 #[test]
