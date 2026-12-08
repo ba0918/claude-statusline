@@ -5,6 +5,8 @@ follow [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+## [0.2.0] - 2026-12-09
+
 - `claude-statusline --provider agy` can now be used as Antigravity CLI's status line command.
   It shows the model and reasoning effort, context usage, remaining quota and estimated cost
   when reported by agy. No changes are needed to existing Claude Code settings.
@@ -36,5 +38,6 @@ follow [Semantic Versioning](https://semver.org/).
 - Markers for the claude-mods mod, invisible without it: the cache expiry, the slot for the
   Fable allowance at the end of the budget line, and the start of the warning row.
 
+[0.2.0]: https://github.com/ba0918/claude-statusline/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/ba0918/claude-statusline/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/ba0918/claude-statusline/releases/tag/v0.1.0
