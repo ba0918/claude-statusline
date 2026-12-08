@@ -3,7 +3,6 @@
 use crate::input::Input;
 pub use crate::lines::Probe;
 use crate::lines::{budget::budget, load::load, place::place};
-use crate::marker::ROW_WARN;
 pub use crate::style::Colour;
 use crate::style::{Code, Style};
 use crate::text::truncate;
@@ -25,7 +24,7 @@ fn warning_row(input: &Input, style: Style) -> Option<String> {
         return None;
     }
     let text = format!("❗ {}", input.wrong.join(" "));
-    let marker = if input.agy.is_none() { ROW_WARN } else { "" };
+    let marker = input.mod_markers.warning_prefix();
     Some(format!("{marker}{}", style.text(Code::Yellow, &text)))
 }
 

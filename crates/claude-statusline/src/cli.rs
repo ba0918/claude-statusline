@@ -11,25 +11,45 @@ pub(crate) enum Command {
     UsageError,
 }
 
-pub(crate) const USAGE: &str = "\
-usage: claude-statusline [--provider claude|agy | --version | --help]
+pub(crate) fn usage() -> String {
+    let names: Vec<_> = Provider::SUPPORTED.iter().map(|p| p.name()).collect();
+    let name_width = names.iter().map(|name| name.len()).max().unwrap_or(0);
+    let providers = names.join("|");
+    let mut message = format!(
+        "\
+usage: claude-statusline [--provider {providers} | --version | --help]
 
 Reads session state as JSON on standard input and prints the status line.
 
-  --provider claude  read Claude Code session state (default)
-  --provider agy     read Antigravity CLI session state
-  --version          print the version
-  --help             print this message
-";
+"
+    );
+    for &provider in Provider::SUPPORTED {
+        let default = if provider == Provider::default() {
+            " (default)"
+        } else {
+            ""
+        };
+        message.push_str(&format!(
+            "  --provider {:<name_width$}  read {} session state{default}\n",
+            provider.name(),
+            provider.host_name(),
+        ));
+    }
+    let flag_width = "--provider ".len() + name_width;
+    message.push_str(&format!(
+        "  {:<flag_width$}  print the version\n  {:<flag_width$}  print this message\n",
+        "--version", "--help",
+    ));
+    message
+}
 
 /// The arguments after the program name.
 pub(crate) fn parse(args: &[OsString]) -> Command {
     match args {
-        [] => Command::Run(Provider::Claude),
-        [flag, value] if flag == "--provider" && value == "claude" => {
-            Command::Run(Provider::Claude)
+        [] => Command::Run(Provider::default()),
+        [flag, value] if flag == "--provider" => {
+            Provider::from_name(value).map_or(Command::UsageError, Command::Run)
         }
-        [flag, value] if flag == "--provider" && value == "agy" => Command::Run(Provider::Agy),
         [only] if only == "--version" => Command::Version,
         [only] if only == "--help" => Command::Help,
         _ => Command::UsageError,

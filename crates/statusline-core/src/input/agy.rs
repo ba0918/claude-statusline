@@ -1,25 +1,6 @@
 use serde_json::{Map, Value};
 
-use super::{Input, Reader};
-
-#[derive(Debug, Clone, PartialEq)]
-pub(crate) struct Details {
-    pub(crate) terminal_columns: Option<i64>,
-    pub(crate) quotas: Vec<Quota>,
-}
-
-#[derive(Debug, Clone, PartialEq)]
-pub(crate) struct Quota {
-    pub(crate) label: String,
-    pub(crate) remaining: Remaining,
-    pub(crate) reset_in_seconds: Option<f64>,
-}
-
-#[derive(Debug, Clone, PartialEq)]
-pub(crate) enum Remaining {
-    Fraction(f64),
-    Amount(f64),
-}
+use super::{BudgetEntry, Cost, Input, ModMarkers, Quota, Reader, Remaining};
 
 pub(super) fn read(mut reader: Reader, root: &Map<String, Value>) -> Input {
     let root = Some(root);
@@ -36,9 +17,11 @@ pub(super) fn read(mut reader: Reader, root: &Map<String, Value>) -> Input {
     let context_used = reader.number(context, "context_window.used_percentage");
     let context_tokens = reader.number(context, "context_window.total_input_tokens");
     let terminal_columns = reader.field(root, "terminal_width", |v| v.as_i64().filter(|w| *w > 0));
-    let quotas = read_quotas(&mut reader, root);
-    let cost = reader.object(root, "cost");
-    let cost_usd = reader.number(cost, "cost.total_usd");
+    let budget = read_quotas(&mut reader, root);
+    let cost_obj = reader.object(root, "cost");
+    let cost = reader
+        .number(cost_obj, "cost.total_usd")
+        .map(Cost::EstimatedUsd);
     Input {
         project_dir,
         cwd,
@@ -46,12 +29,11 @@ pub(super) fn read(mut reader: Reader, root: &Map<String, Value>) -> Input {
         effort,
         context_used,
         context_tokens,
-        cost_usd,
+        budget,
+        cost,
+        mod_markers: ModMarkers::None,
+        terminal_columns,
         wrong: reader.wrong,
-        agy: Some(Details {
-            terminal_columns,
-            quotas,
-        }),
         ..Input::default()
     }
 }
@@ -66,7 +48,7 @@ fn without_effort_suffix(mut name: String, effort: Option<&str>) -> String {
     name
 }
 
-fn read_quotas(reader: &mut Reader, root: Option<&Map<String, Value>>) -> Vec<Quota> {
+fn read_quotas(reader: &mut Reader, root: Option<&Map<String, Value>>) -> Vec<BudgetEntry> {
     let Some(buckets) = reader.object(root, "quota") else {
         return Vec::new();
     };
@@ -84,7 +66,7 @@ fn read_quotas(reader: &mut Reader, root: Option<&Map<String, Value>>) -> Vec<Qu
         };
         let mut bucket = Reader::default();
         if let Some(quota) = read_quota(&mut bucket, fields, &label) {
-            quotas.push(quota);
+            quotas.push(BudgetEntry::Remaining(quota));
         }
         reader.wrong.extend(
             bucket

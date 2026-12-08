@@ -1,6 +1,7 @@
 //! The markers the output carries for the claude-mods mod (`docs/spec/mod-markers.md`).
 
 use crate::format;
+use crate::input::ModMarkers;
 use crate::text::{Token, tokens};
 
 /// `ESC ] 7777 ; claude-statusline/1 ;`, the part every marker starts with.
@@ -12,6 +13,29 @@ pub const SLOT_FABLE: &str = "\x1b]7777;claude-statusline/1;slot=fable\x07";
 pub const ROW_WARN: &str = "\x1b]7777;claude-statusline/1;row=warn\x07";
 /// Closes the cache expiry marker.
 pub const CACHE_END: &str = "\x1b]7777;claude-statusline/1;end\x07";
+
+impl ModMarkers {
+    pub(crate) fn budget_suffix(self) -> &'static str {
+        match self {
+            Self::ClaudeMods => SLOT_FABLE,
+            Self::None => "",
+        }
+    }
+
+    pub(crate) fn warning_prefix(self) -> &'static str {
+        match self {
+            Self::ClaudeMods => ROW_WARN,
+            Self::None => "",
+        }
+    }
+
+    pub(crate) fn cache_expiry(self, expires_at: f64) -> (String, &'static str) {
+        match self {
+            Self::ClaudeMods => (cache_open(expires_at), CACHE_END),
+            Self::None => (String::new(), ""),
+        }
+    }
+}
 
 /// Opens the cache expiry marker, for an expiry in epoch seconds.
 pub(crate) fn cache_open(expires_at: f64) -> String {

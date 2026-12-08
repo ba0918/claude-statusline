@@ -1,32 +1,15 @@
 //! Session state, read field by field with its type checked.
 
 mod agy;
+mod claude;
+mod provider;
+
+use std::borrow::Cow;
 
 use serde_json::{Map, Number, Value};
 
 use crate::format;
-pub(crate) use agy::{Quota, Remaining};
-
-/// The program providing the session state on standard input.
-#[derive(Debug, Clone, Copy, PartialEq, Eq)]
-#[non_exhaustive]
-pub enum Provider {
-    Claude,
-    Agy,
-}
-
-impl Provider {
-    /// Reads this provider's input; anything but a JSON object is [`NoData`].
-    pub fn parse(self, bytes: &[u8]) -> Result<Input, NoData> {
-        let root: Value = serde_json::from_slice(bytes).map_err(|_| NoData)?;
-        let root = root.as_object().ok_or(NoData)?;
-        let reader = Reader::default();
-        Ok(match self {
-            Self::Claude => reader.read_claude(root),
-            Self::Agy => agy::read(reader, root),
-        })
-    }
-}
+pub use provider::Provider;
 
 /// The input was not a JSON object: empty, not JSON, or another kind of value.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -90,6 +73,29 @@ pub struct RateWindow {
     pub(crate) resets_at: Option<f64>,
 }
 
+#[derive(Debug, Clone, PartialEq)]
+pub(crate) enum BudgetEntry {
+    Window {
+        label: Cow<'static, str>,
+        duration_seconds: f64,
+        rate: RateWindow,
+    },
+    Remaining(Quota),
+}
+
+#[derive(Debug, Clone, PartialEq)]
+pub(crate) struct Quota {
+    pub(crate) label: String,
+    pub(crate) remaining: Remaining,
+    pub(crate) reset_in_seconds: Option<f64>,
+}
+
+#[derive(Debug, Clone, PartialEq)]
+pub(crate) enum Remaining {
+    Fraction(f64),
+    Amount(f64),
+}
+
 /// `prompt_cache`.
 #[derive(Debug, Clone, Default, PartialEq)]
 pub struct Cache {
@@ -101,6 +107,19 @@ pub struct Cache {
     pub(crate) recache_tokens: Option<f64>,
     pub(crate) misses: Option<Integer>,
     pub(crate) causes: Option<Vec<String>>,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq)]
+pub(crate) enum Cost {
+    ReportedUsd(f64),
+    EstimatedUsd(f64),
+}
+
+#[derive(Debug, Clone, Copy, Default, PartialEq, Eq)]
+pub(crate) enum ModMarkers {
+    #[default]
+    ClaudeMods,
+    None,
 }
 
 /// Every field the status line reads; an absent or wrongly typed one is `None`.
@@ -115,18 +134,18 @@ pub struct Input {
     pub(crate) fast_mode: Option<bool>,
     pub(crate) context_used: Option<f64>,
     pub(crate) context_tokens: Option<f64>,
-    pub(crate) five_hour: RateWindow,
-    pub(crate) seven_day: RateWindow,
+    pub(crate) budget: Vec<BudgetEntry>,
     pub(crate) cache: Cache,
-    pub(crate) cost_usd: Option<f64>,
+    pub(crate) cost: Option<Cost>,
     pub(crate) duration_ms: Option<f64>,
     pub(crate) lines_added: Option<Integer>,
     pub(crate) lines_removed: Option<Integer>,
     pub(crate) pr_number: Option<Integer>,
     pub(crate) pr_review_state: Option<String>,
+    pub(crate) mod_markers: ModMarkers,
+    pub(crate) terminal_columns: Option<i64>,
     /// The paths of the fields that had the wrong type, in the order of the input table.
     pub(crate) wrong: Vec<String>,
-    pub(crate) agy: Option<agy::Details>,
 }
 
 impl Input {
@@ -141,13 +160,13 @@ impl Input {
 
     /// The terminal width reported by the host, before the one-column margin.
     pub fn terminal_columns(&self) -> Option<i64> {
-        self.agy.as_ref()?.terminal_columns
+        self.terminal_columns
     }
 }
 
 /// Reads Claude Code input; anything but a JSON object is [`NoData`].
 pub fn parse(bytes: &[u8]) -> Result<Input, NoData> {
-    Provider::Claude.parse(bytes)
+    Provider::default().parse(bytes)
 }
 
 /// Reads fields in the order of the input table, so the wrong paths come out in it.
@@ -157,83 +176,6 @@ struct Reader {
 }
 
 impl Reader {
-    fn read_claude(mut self, root: &Map<String, Value>) -> Input {
-        let root = Some(root);
-        let workspace = self.object(root, "workspace");
-        let project_dir = self.string(workspace, "workspace.project_dir");
-        let cwd = self.string(root, "cwd");
-        let worktree_obj = self.object(root, "worktree");
-        let worktree_name = self.string(worktree_obj, "worktree.name");
-        let worktree = worktree_obj.filter(|w| !w.is_empty()).map(|_| Worktree {
-            name: worktree_name,
-        });
-        let model_obj = self.object(root, "model");
-        let model = self.string(model_obj, "model.display_name");
-        let effort_obj = self.object(root, "effort");
-        let effort = self.string(effort_obj, "effort.level");
-        let thinking_obj = self.object(root, "thinking");
-        let thinking = self.boolean(thinking_obj, "thinking.enabled");
-        let fast_mode = self.boolean(root, "fast_mode");
-        let context = self.object(root, "context_window");
-        let context_used = self.number(context, "context_window.used_percentage");
-        let context_tokens = self.number(context, "context_window.total_input_tokens");
-        let rate_limits = self.object(root, "rate_limits");
-        let five = self.object(rate_limits, "rate_limits.five_hour");
-        let five_hour = RateWindow {
-            used: self.number(five, "rate_limits.five_hour.used_percentage"),
-            resets_at: self.number(five, "rate_limits.five_hour.resets_at"),
-        };
-        let seven = self.object(rate_limits, "rate_limits.seven_day");
-        let seven_day = RateWindow {
-            used: self.number(seven, "rate_limits.seven_day.used_percentage"),
-            resets_at: self.number(seven, "rate_limits.seven_day.resets_at"),
-        };
-        let pc = self.object(root, "prompt_cache");
-        let cache = Cache {
-            caching_observed: self.boolean(pc, "prompt_cache.caching_observed"),
-            hit_ratio: self.number(pc, "prompt_cache.hit_ratio"),
-            warm: self.boolean(pc, "prompt_cache.warm"),
-            ttl: self.string(pc, "prompt_cache.ttl"),
-            expires_at: self.number(pc, "prompt_cache.expires_at"),
-            recache_tokens: self.number(pc, "prompt_cache.recache_tokens_if_cold"),
-            misses: self.integer(pc, "prompt_cache.misses"),
-            causes: {
-                let cause = self.object(pc, "prompt_cache.last_miss_cause");
-                self.strings(cause, "prompt_cache.last_miss_cause.causes")
-            },
-        };
-        let cost = self.object(root, "cost");
-        let cost_usd = self.number(cost, "cost.total_cost_usd");
-        let duration_ms = self.number(cost, "cost.total_duration_ms");
-        let lines_added = self.integer(cost, "cost.total_lines_added");
-        let lines_removed = self.integer(cost, "cost.total_lines_removed");
-        let pr = self.object(root, "pr");
-        let pr_number = self.integer(pr, "pr.number");
-        let pr_review_state = self.string(pr, "pr.review_state");
-        Input {
-            project_dir,
-            cwd,
-            worktree,
-            model,
-            effort,
-            thinking,
-            fast_mode,
-            context_used,
-            context_tokens,
-            five_hour,
-            seven_day,
-            cache,
-            cost_usd,
-            duration_ms,
-            lines_added,
-            lines_removed,
-            pr_number,
-            pr_review_state,
-            wrong: self.wrong,
-            agy: None,
-        }
-    }
-
     /// The value at `path` under `parent` when present, not null, and of the kind
     /// `accept` takes; a value of another kind is reported.
     fn field<'a, T>(
@@ -316,14 +258,14 @@ mod tests {
     #[test]
     fn null_is_absent_and_not_reported() {
         let input = parse_str(r#"{"cost": null}"#);
-        assert_eq!(input.cost_usd, None);
+        assert_eq!(input.cost, None);
         assert!(input.wrong.is_empty());
     }
 
     #[test]
     fn a_field_of_the_wrong_type_is_absent_and_reported() {
         let input = parse_str(r#"{"cost": {"total_cost_usd": "6"}}"#);
-        assert_eq!(input.cost_usd, None);
+        assert_eq!(input.cost, None);
         assert_eq!(input.wrong, ["cost.total_cost_usd"]);
     }
 
@@ -363,8 +305,11 @@ mod tests {
         );
         assert_eq!(input.project_dir.as_deref(), Some("/w/r"));
         assert_eq!(input.model.as_deref(), Some("Opus"));
-        assert_eq!(input.seven_day.used, Some(58.0));
-        assert_eq!(input.seven_day.resets_at, Some(100.0));
+        let Some(BudgetEntry::Window { rate, .. }) = input.budget.first() else {
+            panic!("the seven-day window is present");
+        };
+        assert_eq!(rate.used, Some(58.0));
+        assert_eq!(rate.resets_at, Some(100.0));
         assert_eq!(input.cache.misses.as_ref().map(Integer::text), Some("2"));
         assert_eq!(input.pr_number.as_ref().map(Integer::text), Some("7"));
         assert_eq!(input.pr_review_state.as_deref(), Some("draft"));

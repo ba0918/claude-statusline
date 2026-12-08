@@ -17,10 +17,10 @@ fn main() -> ExitCode {
             "claude-statusline {}\n",
             env!("CARGO_PKG_VERSION")
         )),
-        Command::Help => print(cli::USAGE),
+        Command::Help => print(&cli::usage()),
         Command::UsageError => {
             // Nothing more can be done when standard error is closed.
-            let _ = std::io::stderr().write_all(cli::USAGE.as_bytes());
+            let _ = std::io::stderr().write_all(cli::usage().as_bytes());
             ExitCode::from(2)
         }
     }

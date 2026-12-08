@@ -2,8 +2,7 @@
 
 use super::{Detail, Probe, first_that_fits, join};
 use crate::format::{cost, duration, percentage, time_to, token_count};
-use crate::input::{Cache, Input};
-use crate::marker::{CACHE_END, cache_open};
+use crate::input::{Cache, Cost, Input, ModMarkers};
 use crate::meter::context_meter;
 use crate::style::{Code, Gauge, Style, level};
 
@@ -37,14 +36,18 @@ fn segments(input: &Input, now: f64, style: Style, detail: Detail) -> Vec<String
         }
         out.push(seg);
     }
-    if let Some(seg) = cache(&input.cache, now, style, detail) {
+    if let Some(seg) = cache(&input.cache, input.mod_markers, now, style, detail) {
         out.push(seg);
     }
-    if let Some(usd) = input.cost_usd {
-        let mut price = cost(usd);
-        if input.agy.is_some() {
-            price.insert(0, '≈');
-        }
+    if let Some(amount) = input.cost {
+        let price = match amount {
+            Cost::ReportedUsd(usd) => cost(usd),
+            Cost::EstimatedUsd(usd) => {
+                let mut price = cost(usd);
+                price.insert(0, '≈');
+                price
+            }
+        };
         out.push(format!("💰 {}", style.text(Code::Yellow, &price)));
     }
     if let Some(ms) = input.duration_ms {
@@ -53,7 +56,13 @@ fn segments(input: &Input, now: f64, style: Style, detail: Detail) -> Vec<String
     out
 }
 
-fn cache(cache: &Cache, now: f64, style: Style, detail: Detail) -> Option<String> {
+fn cache(
+    cache: &Cache,
+    markers: ModMarkers,
+    now: f64,
+    style: Style,
+    detail: Detail,
+) -> Option<String> {
     if cache.caching_observed != Some(true) {
         return None;
     }
@@ -71,11 +80,11 @@ fn cache(cache: &Cache, now: f64, style: Style, detail: Detail) -> Option<String
     }
     if cache.warm == Some(true) {
         if let Some(expires_at) = cache.expires_at {
+            let (open, close) = markers.cache_expiry(expires_at);
             let mut seg = format!(
-                "{} {}{}{}{CACHE_END}{}",
+                "{} {}{open}{}{close}{}",
                 style.text(Code::Dim, "warm"),
                 style.code(Code::Green),
-                cache_open(expires_at),
                 time_to(expires_at, now),
                 style.code(Code::Reset),
             );
